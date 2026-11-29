@@ -16,7 +16,7 @@ Click **More info**, then **Run anyway**.
 
 ## One rule
 
-Write only from the character selection screen, or with the game closed.
+Apply only from the character selection screen, or with the game closed.
 A loaded character overwrites anything you write.
 
 Your save is copied into `backups\` before every write.
