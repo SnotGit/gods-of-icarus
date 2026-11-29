@@ -1,7 +1,7 @@
 # Gods Of Icarus
 
-Builds your orbital inventory and your mounts in **Icarus**.
-Runs on your own PC. Nothing is uploaded, no account.
+Builds your orbital inventoryc reate your mounts and install GOI mods in **Icarus**.
+Offline application runs on your own PC. No account needed.
 
 ## Install
 
