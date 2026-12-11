@@ -11,21 +11,21 @@
     "magic-box_*_P.pak"
   ],
   "pack": [
-    "magic-box/aluminium",
-    "magic-box/clay",
-    "magic-box/concrete",
-    "magic-box/glass",
-    "magic-box/ice",
-    "magic-box/limestone",
-    "magic-box/reinforced-glass",
-    "magic-box/wood-parts/sandworm",
-    "magic-box/scoria-brick",
-    "magic-box/scoria",
-    "magic-box/stone-brick",
-    "magic-box/stone",
-    "magic-box/thatch",
-    "magic-box/wood-parts/basic",
-    "magic-box/wood-parts/interior",
-    "magic-box/wood-parts/waxed"
+    "magic-box/building-parts/aluminium",
+    "magic-box/building-parts/clay",
+    "magic-box/building-parts/concrete",
+    "magic-box/building-parts/glass",
+    "magic-box/building-parts/ice",
+    "magic-box/building-parts/limestone",
+    "magic-box/building-parts/reinforced-glass",
+    "magic-box/building-parts/wood-parts/sandworm",
+    "magic-box/building-parts/scoria-brick",
+    "magic-box/building-parts/scoria",
+    "magic-box/building-parts/stone-brick",
+    "magic-box/building-parts/stone",
+    "magic-box/building-parts/thatch",
+    "magic-box/building-parts/wood-parts/basic",
+    "magic-box/building-parts/wood-parts/interior",
+    "magic-box/building-parts/wood-parts/waxed"
   ]
 }

@@ -1,4 +1,4 @@
-{"RowStruct":"/Script/Icarus.InventoryInfo","Defaults":{"InventoryID":{"Value":"Undefined"},"SlotTemplate":{"RowName":"None","DataTableName":"D_TagQueries"},"StartingSlots":0,"SlotOverrides":[],"RemoveOnly":false,"bIsClientSideOnly":false,"Stats":{}},"_table":"D_InventoryInfo","_source":"Inventory/D_InventoryInfo.json","_rows":211,"Rows":[
+{"RowStruct":"/Script/Icarus.InventoryInfo","Defaults":{"InventoryID":{"Value":"Undefined"},"SlotTemplate":{"RowName":"None","DataTableName":"D_TagQueries"},"StartingSlots":0,"SlotOverrides":[],"RemoveOnly":false,"bIsClientSideOnly":false,"Stats":{}},"_table":"D_InventoryInfo","_source":"Inventory/D_InventoryInfo.json","_rows":214,"Rows":[
 {"Name":"Quickbar","InventoryID":{"Value":"Quickbar"},"SlotTemplate":{"RowName":"General_Inventory_Slot"},"StartingSlots":12,"SlotOverrides":[{"Query":{"RowName":"Any_Utility","DataTableName":"D_TagQueries"},"Location":10},{"Query":{"RowName":"Player_Fists","DataTableName":"D_TagQueries"},"Location":11}]},
 {"Name":"Backpack","InventoryID":{"Value":"Backpack"},"SlotTemplate":{"RowName":"General_Inventory_Slot"},"StartingSlots":24},
 {"Name":"Suit","InventoryID":{"Value":"Suit"},"SlotTemplate":{"RowName":"General_Inventory_Slot"}},
@@ -209,5 +209,8 @@
 {"Name":"Chemostat","InventoryID":{"Value":"General"},"StartingSlots":1},
 {"Name":"Mission_NPC_One_Slot","InventoryID":{"Value":"General"},"StartingSlots":1},
 {"Name":"Weapon_Launcher_T2","InventoryID":{"Value":"General"},"SlotTemplate":{"RowName":"Any_Launcher_Projectiles"},"StartingSlots":1},
-{"Name":"Slotable_Generic_1","InventoryID":{"Value":"Slotable"},"StartingSlots":1}
+{"Name":"Slotable_Generic_1","InventoryID":{"Value":"Slotable"},"StartingSlots":1},
+{"Name":"Paint_Brush_Paint","InventoryID":{"Value":"General"},"SlotTemplate":{"RowName":"Any_Paint"},"StartingSlots":1,"Metadata":{"RequiredFeatureLevel":{"RowName":"Ursa"}}},
+{"Name":"Mount_Accessory","InventoryID":{"Value":"Saddle"},"SlotTemplate":{"RowName":"Any_Accessory"},"StartingSlots":1},
+{"Name":"Mount_Accessory_Laika","InventoryID":{"Value":"Saddle"},"SlotTemplate":{"RowName":"Any_Accessory_Laika"},"StartingSlots":1}
 ]}

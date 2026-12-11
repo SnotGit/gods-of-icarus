@@ -1,0 +1,5 @@
+building-parts\fortified-glass - loadout contents:
+
+- Fortified Glass Wall x20
+- Fortified Glass Floor x20
+- Fortified Glass Ramp x20

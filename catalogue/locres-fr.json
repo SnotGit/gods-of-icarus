@@ -320,6 +320,9 @@
  "\"UDA stole our homes.\r\nTPS stole our peace.\r\nNo heroes here.\r\nJust people too angry to sleep.\"": [
   "« L'ADU nous a volé nos maisons.\r\nLe TPS nous a volé notre paix.\r\nIl n'y a pas de héros ici.\r\nJuste des gens trop en colère pour dormir. »"
  ],
+ "\"UDA survey tagged them as 'Gallants' like they're some noble cavalry mount. In practice, their whole survival strategy is hearing your boots thud three hundred meters out and vanishing into the tree line at eighty K's an hour.\"": [
+  "L'équipe d'exploration de l'ADU les a baptisés \"Gallants\", comme s'il s'agissait de nobles montures de cavalerie. En pratique, toute leur stratégie de survie consiste à entendre le bruit de vos bottes à trois cents mètres et à disparaître dans la lisière des arbres à quatre-vingts kilomètres à l'heure."
+ ],
  "\"Unknown Ore\"": [
   "\"Minerai inconnu\""
  ],
@@ -6560,9 +6563,6 @@
  "A Module for increasing cold resistance.": [
   "Un module qui augmente la résistance au froid."
  ],
- "A Module for increasing exposure resist": [
-  "Un module qui augmente la résistance à l'exposition"
- ],
  "A Module for increasing heat resistance.": [
   "Un module qui augmente la résistance à la chaleur."
  ],
@@ -6736,9 +6736,6 @@
  ],
  "A Strange Audio log taken from a prospectors suit.": [
   "Un étrange journal Audio provenant d'une combinaison de prospecteur."
- ],
- "A Table for Speciments to be Placed and Examined.": [
-  "Table destinée à déposer et examiner des spécimens."
  ],
  "A Throne crafted from the spoils of victory against a Lava Hunter.": [
   "Un trône fabriqué à partir du butin de la victoire contre un chasseur de lave."
@@ -8118,9 +8115,6 @@
  ],
  "A handy device for holding and storing test tubes.": [
   "Un dispositif pratique pour tenir et ranger des tubes à essai."
- ],
- "A handy device that can be used to move cursor across a computer screen.": [
-  "Appareil pratique permettant de déplacer un curseur sur un écran d’ordinateur."
  ],
  "A handy item that creates a zone of protection, reducing the likelihood of creatures within its large radius. Requires Biofuel.": [
   "Un objet pratique qui crée une zone de protection, réduisant la probabilité d'attaque des créatures dans son large rayon. Nécessite du biocarburant."
@@ -10293,9 +10287,6 @@
  ],
  "A sickle that is kept frosty due to the research into super cooled ice.": [
   "Faucille maintenue glacée grâce aux recherches sur la glace super‑refroidie."
- ],
- "A sickle which emits heats thanks to its obsidian core.": [
-  "Une faucille qui émet de la chaleur grâce à son noyau d’obsidienne."
  ],
  "A sign for Group 15 employees to adhere to.": [
   "Un panneau destiné aux employés du Groupe 15."
@@ -12515,9 +12506,6 @@
  ],
  "Alright, let's go round 'em up!": [
   "D'accord, allons les chercher !"
- ],
- "Alright, lets get out of here!": [
-  "D'accord, foutons le camp d'ici!"
  ],
  "Alright, piece number three.": [
   "Très bien, composant numéro trois."
@@ -16258,12 +16246,6 @@
  "Between you and me, I don't think these briefings have been very forthcoming recently.": [
   "Entre toi et moi, je ne pense pas que ces instructions aient été très complètes récemment."
  ],
- "Beware the base is surrounded by Landmines and has Automative Defence Turrets": [
-  "Attention, la base est entourée de mines terrestres et possède des tourelles de défense automatique"
- ],
- "Beware, the base is surrounded by Landmines and has Automative Defence Turrets": [
-  "Attention, la base est entourée de mines terrestres et de tourelles de défense automatique"
- ],
  "Big Breakfast": [
   "Grand petit déjeuner"
  ],
@@ -17115,9 +17097,6 @@
  "Bosses Killed": [
   "Boss abattus"
  ],
- "Botched terraforming....": [
-  "Terraformage raté…"
- ],
  "Both the tracker on the pod and your suit must have been damaged during your graceful landing.": [
   "Le traceur situé sur la capsule et ta combinaison ont dû être endommagés lors de ton atterrissage en douceur."
  ],
@@ -17618,6 +17597,9 @@
  ],
  "Building waystations as you progress is strongly advised.": [
   "Il est fortement conseillé de construire des stations de passage au fur et à mesure de votre progression."
+ ],
+ "Building: Landing Pad": [
+  "Bâtiment : Plateforme d'atterrissage"
  ],
  "Buildings": [
   "Bâtiments"
@@ -19866,6 +19848,9 @@
  ],
  "Charred Corn": [
   "Maïs grillé"
+ ],
+ "Charred Pineapple": [
+  "Ananas calcinés"
  ],
  "Chase 'em Down": [
   "Chassez-les"
@@ -22307,9 +22292,6 @@
   "Créer",
   "Fabriquer"
  ],
- "Craft & Deliver Parts to the Trucks Engine": [
-  "Fabriquer et livrer des pièces au moteur du camion"
- ],
  "Craft <Important>{ItemName}</> Succeeded!\r\nThe Item has been delivered to your inventory. ": [
   "Fabrication<Important>{ItemName}</>Réussi\r\nL'article a été livré à votre inventaire. "
  ],
@@ -22501,9 +22483,6 @@
  ],
  "Creamy butter infused with garlic's bold flavour.": [
   "Beurre crémeux, infusé d'un ail bien musclé."
- ],
- "Create & Deliver Equipment to the Trucks Storage": [
-  "Créer et livrer des équipements aux camions de stockage"
  ],
  "Create Character": [
   "Créer personnage"
@@ -29471,6 +29450,9 @@
  "Four trillion kilometers from home, these details can make all the difference.": [
   "À quatre milliards de kilomètres de chez nous, ces détails peuvent faire toute la différence."
  ],
+ "Foxes are clever, high-energy scavengers that take about two minutes to figure out how storage bin latches work. They have a keen eye for movement and are generally fairly skittish around larger creatures unless humans are nearby.": [
+  "Les renards sont des charognards malins et pleins d'énergie auxquels il faut environ deux minutes pour comprendre comment fonctionnent les loquets des coffres de rangement. Ils ont l'œil vif pour repérer le moindre mouvement et se montrent généralement assez craintifs envers les créatures plus imposantes, à moins que des humains ne se trouvent à proximité."
+ ],
  "Fractured Glacier": [
   "Glacier fracturé"
  ],
@@ -31464,6 +31446,9 @@
  "Greet": [
   "Accueillir"
  ],
+ "Greetings Prospector, this is SMPL3, contacting you on behalf of the UDA.": [
+  "Salutations Prospecteur, ici SMPL3, en liaison pour le compte de l'UDA."
+ ],
  "Greetings meatbag. I've discovered some files that show that Group 15 had an experiment running here to see if people could live on the surface for prolonged periods.": [
   "Salut, sac à viande. J'ai trouvé des dossiers indiquant que le Groupe 15 testait ici la viabilité d'une vie en surface sur le long terme."
  ],
@@ -31490,9 +31475,6 @@
  ],
  "Gribblers are small, fur-covered omnivores that scuttle across the tundra with unnerving speed. Their forward-leaning gait and elongated forelimbs give them a hunched, almost primate-like profile, though whatever face they once had has collapsed into a puckered, tooth-studded maw. They scavenge more than they hunt, but desperation - or opportunity - can drive them into sudden melee scrambles. Some have developed the charming habit of lobbing whatever they can grab: ice chunks, bones, frozen filth... all fair game.": [
   "Les gribblers sont de petits omnivores couverts de fourrure qui se déplacent à toute vitesse dans la toundra. Leur démarche penchée vers l'avant et leurs membres antérieurs allongés leur donnent un profil voûté, presque simiesque, bien que leur visage se soit effondré pour ne laisser place qu'à une gueule plissée et hérissée de dents. Ils sont plus charognards que chasseurs, mais le désespoir - ou l'opportunité - peut les pousser à se lancer dans des combats soudains. Certains ont développé l'habitude charmante de lancer tout ce qu'ils peuvent attraper : morceaux de glace, os, déchets gelés... tout y passe."
- ],
- "Griffs' Backpack": [
-  "Sac à dos de Griff"
  ],
  "Grilled Freshwater Fillet": [
   "Filet d'eau douce grillé"
@@ -32541,9 +32523,6 @@
  ],
  "Heated Water Warms you.": [
   "L'eau chauffée vous réchauffe."
- ],
- "Heated facilitating in the process of protein denaturation.": [
-  "Chauffé pour faciliter la dénaturation des protéines."
  ],
  "Heated mineral water greatly increases health and stamina regeneration": [
   "L'eau minérale chauffée augmente considérablement la régénération de la santé et de l'endurance"
@@ -34268,9 +34247,6 @@
  "I don't like it Victor, I don't want us to rely on-": [
   "Je n'aime pas ça, Victor, je ne veux pas que nous dépendions de"
  ],
- "I don't like the look of that pillar. Break off a sample so we can find out what its made of.": [
-  "Je n'aime pas le style de ce pilier. Prélevez un échantillon et nous pourrons trouver de quoi il est constitué."
- ],
  "I don't like this, I don't like this one bit. ": [
   "Je n'aime pas ça, je n'aime pas ça du tout. "
  ],
@@ -35707,9 +35683,6 @@
  ],
  "If you wouldn't mind.": [
   "Si ça ne te dérange pas, bien sûr."
- ],
- "If you'd taken a second to listen to me this wouldn't be neccessary.": [
-  "Si vous aviez pris le temps de m'écouter, on en serait pas là."
  ],
  "If you're aiming to impress Sinotai, I'd say you succeeded,": [
   "Si tu cherches à impressionner Sinotai, je dirais que tu as réussi."
@@ -45260,9 +45233,6 @@
  "Objects active on this Prospect:": [
   "Objets actifs sur ce Prospect :"
  ],
- "Observe The Quarrite Subvarients & Collect Samples": [
-  "Étudiez les sous‑variantes de Quarrite et prélevez des échantillons"
- ],
  "Obsidian": [
   "Obsidienne"
  ],
@@ -46076,9 +46046,6 @@
  "Only the best of the best for your precious pet.": [
   "Le meilleur du meilleur pour votre précieux animal de compagnie."
  ],
- "Oooh these guys doesn't look so good. You must feel terrible about this.": [
-  "Oooh, ces types n'ont pas l'air en forme. Vous devez vous sentir terriblement coupable."
- ],
  "Oooh. Contractor, another log file is available. Enjoy some background noise.": [
   "Oooh. Prospecteur, un autre fichier journal est disponible. Profitez d'un peu de bruit de fond."
  ],
@@ -46673,9 +46640,6 @@
  "Paints": [
   "Peintures"
  ],
- "Paints lovingly crafted for Portrait Painting": [
-  "Peintures fabriquées avec amour pour la peinture de portrait"
- ],
  "Pale hide and insulated limbs show how it survived the cold - until now.": [
   "Sa peau pâle et ses membres isolés montrent comment il a survécu au froid, jusqu'à présent."
  ],
@@ -47116,6 +47080,9 @@
  ],
  "Place Down a Beacon within the Outpost": [
   "Placer une balise dans l'avant-poste"
+ ],
+ "Place Eggs Back Into A Nest": [
+  "Replacer les œufs dans un nid"
  ],
  "Place Exotics in Delivery Pod": [
   "Placer des Exotiques dans la Capsule de Livraison"
@@ -50384,9 +50351,6 @@
  ],
  "Reel In": [
   "Enroulement"
- ],
- "Refill the Trucks Resource Tanks": [
-  "Remplir les réservoirs de ressources des camions"
  ],
  "Refined Drive": [
   "Propulseur raffiné"
@@ -57047,9 +57011,6 @@
  "Stable Garganutan DNA Sample": [
   "Échantillon stable d’ADN de Garganutan"
  ],
- "Stablise the Fisheries Officer with HEAL Device": [
-  "Stabiliser le spécialiste de la pêche à l'aide du dispositif HEAL"
- ],
  "Stack": [
   "Pile"
  ],
@@ -60469,9 +60430,6 @@
  ],
  "The Slugger": [
   "Le Cogneur"
- ],
- "The Sonic Device was found in the pevious mission or Can be crafted at the Machining Bench": [
-  "Le Dispositif Sonique a été trouvé dans la mission précédente ou peut être fabriqué sur le Banc d'Usinage"
  ],
  "The Stalker has a strong pack mentality, oriented around small family groups. The only creature native to Icarus to show such intense bonds. It's strong, agile and smart. The perfect hunter.": [
   "Le Stalker a un fort instinct de meute, orientée autour de petits groupes familiaux. C'est la seule créature originaire d'Icarus à montrer des liens aussi intenses. Il est fort, agile et intelligent. Le chasseur parfait."
@@ -65514,9 +65472,6 @@
  "Uranium Locator": [
   "Détecteur d'Uranium"
  ],
- "Uranium Metal that can be moulded to be used in for crafting. ": [
-  "De l'uranium inerte qui peut être travaillé pour fabriquer des objets. "
- ],
  "Uranium Rod": [
   "Barre d'uranium"
  ],
@@ -69154,9 +69109,6 @@
  ],
  "Yes, yes, but saving lives won't make you rich will it Contractor?": [
   "Oui, oui, mais sauver des vies ne vous rendra pas riche, n'est-ce pas ?"
- ],
- "Yes, you're just the bees knees, my darling prospector. Oh how I love you prospector-": [
-  "Oui, vous êtes vraiment le meilleur, mon cher prospecteur. Oh, comme je vous aime, prospecteur..."
  ],
  "Yet another frustrating obstacle.": [
   "Encore un obstacle frustrant."

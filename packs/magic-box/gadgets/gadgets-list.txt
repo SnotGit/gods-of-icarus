@@ -1,0 +1,5 @@
+magic-box\gadgets - loadout contents:
+
+- Tesla Coil
+- Advanced Orbital Exchange Interface
+- Dropship Landing Pad

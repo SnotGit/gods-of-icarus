@@ -833,7 +833,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 210,
+  "utilisationsDansLeJeu": 214,
   "contenuMort": false
  },
  {
@@ -842,7 +842,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 211,
+  "utilisationsDansLeJeu": 215,
   "contenuMort": false
  },
  {
@@ -851,7 +851,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 210,
+  "utilisationsDansLeJeu": 214,
   "contenuMort": false
  },
  {
@@ -869,7 +869,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 211,
+  "utilisationsDansLeJeu": 215,
   "contenuMort": false
  },
  {
@@ -878,7 +878,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 211,
+  "utilisationsDansLeJeu": 215,
   "contenuMort": false
  },
  {
@@ -896,7 +896,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 210,
+  "utilisationsDansLeJeu": 214,
   "contenuMort": false
  },
  {
@@ -1157,7 +1157,7 @@
   "description": "+{0}% Health Regeneration in the Arctic",
   "categorie": "Health",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 13,
+  "utilisationsDansLeJeu": 16,
   "contenuMort": false
  },
  {
@@ -2264,7 +2264,7 @@
   "description": "+{0} Insulation from Temperature",
   "categorie": "Building",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 18,
+  "utilisationsDansLeJeu": 20,
   "contenuMort": false
  },
  {
@@ -2327,7 +2327,7 @@
   "description": "+{0}% Cart Movement Speed When Active",
   "categorie": "Movement",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 8,
+  "utilisationsDansLeJeu": 7,
   "contenuMort": false
  },
  {
@@ -2381,7 +2381,7 @@
   "description": "+{0}% Caught Saltwater Fish Quality",
   "categorie": "",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 9,
+  "utilisationsDansLeJeu": 10,
   "contenuMort": false
  },
  {
@@ -2885,7 +2885,7 @@
   "description": "+{0}% chance to catch Unique Fish",
   "categorie": "",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 6,
+  "utilisationsDansLeJeu": 7,
   "contenuMort": false
  },
  {
@@ -3047,7 +3047,7 @@
   "description": "{0}kg Character Mass",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 214,
+  "utilisationsDansLeJeu": 218,
   "contenuMort": false
  },
  {
@@ -3317,7 +3317,7 @@
   "description": "+{0}% Cold Resistance",
   "categorie": "Temperature",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 302,
+  "utilisationsDansLeJeu": 318,
   "contenuMort": false
  },
  {
@@ -3353,7 +3353,7 @@
   "description": "+{0} Coziness Bonus",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 513,
+  "utilisationsDansLeJeu": 569,
   "contenuMort": false
  },
  {
@@ -3767,7 +3767,7 @@
   "description": "",
   "categorie": "Deployable",
   "masqueeUI": true,
-  "utilisationsDansLeJeu": 17,
+  "utilisationsDansLeJeu": 36,
   "contenuMort": false
  },
  {
@@ -3821,7 +3821,7 @@
   "description": "+{0}m Nearby Crop Growth Yield",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 3,
+  "utilisationsDansLeJeu": 6,
   "contenuMort": false
  },
  {
@@ -4109,7 +4109,7 @@
   "description": "+{0}% Water Consumed in the Desert",
   "categorie": "Consumption",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 19,
+  "utilisationsDansLeJeu": 22,
   "contenuMort": false
  },
  {
@@ -4412,7 +4412,7 @@
  {
   "stat": "BaseEnduranceChance_%",
   "titre": "",
-  "description": "{0}% Chance on Attack to Add a Endurance Modifier to the Player",
+  "description": "{0}% Chance on Attack to Add an Endurance Modifier to the Player",
   "categorie": "Generic_Damage",
   "masqueeUI": false,
   "utilisationsDansLeJeu": 1,
@@ -4541,7 +4541,7 @@
   "description": "+{0}% Explosive Resistance",
   "categorie": "Resistance",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 64,
+  "utilisationsDansLeJeu": 68,
   "contenuMort": false
  },
  {
@@ -4640,7 +4640,7 @@
   "description": "+{0}% Fall Damage Resistance",
   "categorie": "Resistance",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 129,
+  "utilisationsDansLeJeu": 134,
   "contenuMort": false
  },
  {
@@ -4847,7 +4847,7 @@
   "description": "+{0} Fire Resistance",
   "categorie": "Resistance",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 119,
+  "utilisationsDansLeJeu": 123,
   "contenuMort": false
  },
  {
@@ -5108,7 +5108,7 @@
   "description": "+{0}% Fishing Capture Zone Size",
   "categorie": "Fishing",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 22,
+  "utilisationsDansLeJeu": 23,
   "contenuMort": false
  },
  {
@@ -5459,7 +5459,7 @@
   "description": "+{0} Food Consumption per Hour",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 57,
+  "utilisationsDansLeJeu": 61,
   "contenuMort": false
  },
  {
@@ -5468,7 +5468,7 @@
   "description": "+{0}% Food Consumption",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 245,
+  "utilisationsDansLeJeu": 273,
   "contenuMort": false
  },
  {
@@ -5477,7 +5477,7 @@
   "description": "+{0}% Food Effects Duration",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 151,
+  "utilisationsDansLeJeu": 167,
   "contenuMort": false
  },
  {
@@ -5522,7 +5522,7 @@
   "description": "+{0}% Yield from Foraging",
   "categorie": "Foraging",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 19,
+  "utilisationsDansLeJeu": 20,
   "contenuMort": false
  },
  {
@@ -5612,7 +5612,7 @@
   "description": "+{0} Frost Resistance",
   "categorie": "Resistance",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 113,
+  "utilisationsDansLeJeu": 117,
   "contenuMort": false
  },
  {
@@ -5675,7 +5675,7 @@
   "description": "+{0}% Fruit and Vegetable Modifier Effectiveness",
   "categorie": "",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 124,
+  "utilisationsDansLeJeu": 140,
   "contenuMort": false
  },
  {
@@ -5855,7 +5855,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 75,
+  "utilisationsDansLeJeu": 79,
   "contenuMort": false
  },
  {
@@ -5864,7 +5864,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 74,
+  "utilisationsDansLeJeu": 78,
   "contenuMort": false
  },
  {
@@ -6422,7 +6422,7 @@
   "description": "+{0}% Yield from Harvesting",
   "categorie": "Foraging",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 10,
+  "utilisationsDansLeJeu": 11,
   "contenuMort": false
  },
  {
@@ -6467,7 +6467,7 @@
   "description": "+{0} second delay before Health Regen begins",
   "categorie": "Health",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 205,
+  "utilisationsDansLeJeu": 209,
   "contenuMort": false
  },
  {
@@ -6476,7 +6476,7 @@
   "description": "+{0} Health Regeneration per Minute",
   "categorie": "Health",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 218,
+  "utilisationsDansLeJeu": 222,
   "contenuMort": false
  },
  {
@@ -6485,7 +6485,7 @@
   "description": "+{0}% Health Regeneration",
   "categorie": "Health",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 318,
+  "utilisationsDansLeJeu": 346,
   "contenuMort": false
  },
  {
@@ -6503,7 +6503,7 @@
   "description": "+{0}% Heat Resistance",
   "categorie": "Temperature",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 288,
+  "utilisationsDansLeJeu": 304,
   "contenuMort": false
  },
  {
@@ -6629,7 +6629,7 @@
   "description": "+{0}% Hyperthermia Resistance",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 6,
+  "utilisationsDansLeJeu": 7,
   "contenuMort": false
  },
  {
@@ -6701,7 +6701,7 @@
   "description": "+{0}% chance to Resist Immobilize",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 102,
+  "utilisationsDansLeJeu": 106,
   "contenuMort": false
  },
  {
@@ -6782,7 +6782,7 @@
   "description": "+{0}% Rate of Food Spoiling",
   "categorie": "Item",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 19,
+  "utilisationsDansLeJeu": 20,
   "contenuMort": false
  },
  {
@@ -7610,7 +7610,7 @@
   "description": "+{0}% Yield from Skinning Leather",
   "categorie": "Butchery",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 7,
+  "utilisationsDansLeJeu": 8,
   "contenuMort": false
  },
  {
@@ -7799,7 +7799,7 @@
   "description": "",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 196,
+  "utilisationsDansLeJeu": 200,
   "contenuMort": false
  },
  {
@@ -7808,7 +7808,7 @@
   "description": "+{0}% Maximum Fall Damage",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 196,
+  "utilisationsDansLeJeu": 200,
   "contenuMort": false
  },
  {
@@ -7817,7 +7817,7 @@
   "description": "+{0} Maximum Food Capacity",
   "categorie": "Envirosuit",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 57,
+  "utilisationsDansLeJeu": 61,
   "contenuMort": false
  },
  {
@@ -7853,7 +7853,7 @@
   "description": "+{0}% Maximum Health",
   "categorie": "Health",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 234,
+  "utilisationsDansLeJeu": 266,
   "contenuMort": false
  },
  {
@@ -7925,7 +7925,7 @@
   "description": "+{0} Space in Stomach",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 72,
+  "utilisationsDansLeJeu": 80,
   "contenuMort": false
  },
  {
@@ -7934,7 +7934,7 @@
   "description": "+{0} Maximum Water Capacity",
   "categorie": "Envirosuit",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 57,
+  "utilisationsDansLeJeu": 61,
   "contenuMort": false
  },
  {
@@ -8015,7 +8015,7 @@
   "description": "+{0}% Melee Damage",
   "categorie": "Melee_Weapon",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 157,
+  "utilisationsDansLeJeu": 161,
   "contenuMort": false
  },
  {
@@ -8060,7 +8060,7 @@
   "description": "",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 196,
+  "utilisationsDansLeJeu": 200,
   "contenuMort": false
  },
  {
@@ -8069,7 +8069,7 @@
   "description": "+{0}% Minimum Fall Damage",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 196,
+  "utilisationsDansLeJeu": 200,
   "contenuMort": false
  },
  {
@@ -8429,7 +8429,7 @@
   "description": "{0} Seconds Between Secondary Attacks",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 2,
+  "utilisationsDansLeJeu": 3,
   "contenuMort": false
  },
  {
@@ -8507,7 +8507,7 @@
  {
   "stat": "BaseMovementSpeedWhilePullingCart_+%",
   "titre": "",
-  "description": "{0}% Movement Speed while Pulling Cart",
+  "description": "+{0}% Movement Speed while Pulling Cart",
   "categorie": "Movement",
   "masqueeUI": false,
   "utilisationsDansLeJeu": 3,
@@ -8528,7 +8528,7 @@
   "description": "+{0} Movement Speed",
   "categorie": "Movement",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 222,
+  "utilisationsDansLeJeu": 226,
   "contenuMort": false
  },
  {
@@ -8546,7 +8546,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 159,
+  "utilisationsDansLeJeu": 163,
   "contenuMort": false
  },
  {
@@ -8591,7 +8591,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 19,
+  "utilisationsDansLeJeu": 23,
   "contenuMort": false
  },
  {
@@ -8771,7 +8771,7 @@
   "description": "+{0}% Oxygen Consumed for Stamina Replenishment",
   "categorie": "Stamina",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 28,
+  "utilisationsDansLeJeu": 32,
   "contenuMort": false
  },
  {
@@ -8852,7 +8852,7 @@
   "description": "+{0} Physical Resistance",
   "categorie": "Resistance",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 400,
+  "utilisationsDansLeJeu": 420,
   "contenuMort": false
  },
  {
@@ -9302,7 +9302,7 @@
   "description": "+{0} Poison Resistance",
   "categorie": "Resistance",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 122,
+  "utilisationsDansLeJeu": 126,
   "contenuMort": false
  },
  {
@@ -11714,7 +11714,7 @@
   "description": "+{0}% Skinning Speed",
   "categorie": "Skinning",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 9,
+  "utilisationsDansLeJeu": 10,
   "contenuMort": false
  },
  {
@@ -11804,7 +11804,7 @@
   "description": "+{0}% chance to Resist Slow",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 161,
+  "utilisationsDansLeJeu": 165,
   "contenuMort": false
  },
  {
@@ -12191,7 +12191,7 @@
   "description": "+{0}% Perceived Threat while Stealthed",
   "categorie": "Stealth",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 12,
+  "utilisationsDansLeJeu": 13,
   "contenuMort": false
  },
  {
@@ -12605,7 +12605,7 @@
   "description": "+{0} Swimming Speed",
   "categorie": "Movement",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 195,
+  "utilisationsDansLeJeu": 199,
   "contenuMort": false
  },
  {
@@ -12614,7 +12614,7 @@
   "description": "+{0}% Swimming Speed",
   "categorie": "Movement",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 15,
+  "utilisationsDansLeJeu": 16,
   "contenuMort": false
  },
  {
@@ -12641,7 +12641,7 @@
   "description": "+{0}% Oxygen Consumed while Swimming",
   "categorie": "Consumption",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 1,
+  "utilisationsDansLeJeu": 2,
   "contenuMort": false
  },
  {
@@ -13055,7 +13055,7 @@
   "description": "+{0}% Falling Tree Resistance",
   "categorie": "Resistance",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 20,
+  "utilisationsDansLeJeu": 22,
   "contenuMort": false
  },
  {
@@ -13586,7 +13586,7 @@
   "description": "+{0}% Water Consumed for Stamina Replenishment",
   "categorie": "Stamina",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 28,
+  "utilisationsDansLeJeu": 32,
   "contenuMort": false
  },
  {
@@ -13595,7 +13595,7 @@
   "description": "+{0} Water Consumption per Hour",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 57,
+  "utilisationsDansLeJeu": 61,
   "contenuMort": false
  },
  {
@@ -13604,7 +13604,7 @@
   "description": "+{0}% Water Consumption",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 236,
+  "utilisationsDansLeJeu": 267,
   "contenuMort": false
  },
  {
@@ -13649,7 +13649,7 @@
   "description": "+{0}kg Weight Capacity",
   "categorie": "Weight",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 37,
+  "utilisationsDansLeJeu": 41,
   "contenuMort": false
  },
  {
@@ -14261,7 +14261,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 156,
+  "utilisationsDansLeJeu": 160,
   "contenuMort": false
  },
  {
@@ -16457,8 +16457,8 @@
   "description": "Double XP Event",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 0,
-  "contenuMort": true
+  "utilisationsDansLeJeu": 1,
+  "contenuMort": false
  },
  {
   "stat": "DragonFlyExtraDamageResistance_+%",
@@ -16552,7 +16552,7 @@
  },
  {
   "stat": "DysentryResistance_%",
-  "titre": "Dysentry Resistance",
+  "titre": "Dysentery Resistance",
   "description": "",
   "categorie": "Modifiers",
   "masqueeUI": false,
@@ -18221,13 +18221,22 @@
   "description": "Provides Nearby Seeds with Increased Crop Growth Yield",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 3,
+  "utilisationsDansLeJeu": 6,
   "contenuMort": false
  },
  {
   "stat": "GrantedAuraFearsomePresence_?",
   "titre": "",
   "description": "Intimidates Nearby Hostile Creatures, Reducing Their Melee Damage",
+  "categorie": "Modifiers",
+  "masqueeUI": false,
+  "utilisationsDansLeJeu": 1,
+  "contenuMort": false
+ },
+ {
+  "stat": "GrantedAuraForager_?",
+  "titre": "",
+  "description": "Provides Nearby Allies with Increased Foraging Yield",
   "categorie": "Modifiers",
   "masqueeUI": false,
   "utilisationsDansLeJeu": 1,
@@ -18257,7 +18266,7 @@
   "description": "Nearby Allies have additional Health Regeneration",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 2,
+  "utilisationsDansLeJeu": 5,
   "contenuMort": false
  },
  {
@@ -18266,7 +18275,7 @@
   "description": "Nearby Players More Resistant to Hyperthermia",
   "categorie": "Temperature",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 4,
+  "utilisationsDansLeJeu": 5,
   "contenuMort": false
  },
  {
@@ -18275,7 +18284,7 @@
   "description": "Nearby Players More Resistant to Hypothermia",
   "categorie": "Temperature",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 3,
+  "utilisationsDansLeJeu": 4,
   "contenuMort": false
  },
  {
@@ -18351,6 +18360,15 @@
   "contenuMort": false
  },
  {
+  "stat": "GrantedAuraPreservation_?",
+  "titre": "",
+  "description": "Provides Nearby Allies with Slower Food Spoiling",
+  "categorie": "Modifiers",
+  "masqueeUI": false,
+  "utilisationsDansLeJeu": 1,
+  "contenuMort": false
+ },
+ {
   "stat": "GrantedAuraProtectorTalent_?",
   "titre": "",
   "description": "Provides Nearby Creatures With Gestation Speed And Resistance",
@@ -18410,7 +18428,7 @@
   "description": "Provides Nearby Allies with Reduced Water Consumption",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 1,
+  "utilisationsDansLeJeu": 2,
   "contenuMort": false
  },
  {
@@ -19481,7 +19499,7 @@
   "description": "Quest Item",
   "categorie": "",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 120,
+  "utilisationsDansLeJeu": 124,
   "contenuMort": false
  },
  {
@@ -19490,7 +19508,7 @@
   "description": "Will Not Take Damage From Any Source",
   "categorie": "Character",
   "masqueeUI": true,
-  "utilisationsDansLeJeu": 32,
+  "utilisationsDansLeJeu": 34,
   "contenuMort": false
  },
  {
@@ -19535,7 +19553,7 @@
   "description": "Enables Grazing Behavior",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 29,
+  "utilisationsDansLeJeu": 33,
   "contenuMort": false
  },
  {
@@ -19571,7 +19589,7 @@
   "description": "",
   "categorie": "AI",
   "masqueeUI": true,
-  "utilisationsDansLeJeu": 4,
+  "utilisationsDansLeJeu": 5,
   "contenuMort": false
  },
  {
@@ -21137,7 +21155,7 @@
   "description": "Mount is Replaced by Juvenile When Killed",
   "categorie": "AI",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 5,
+  "utilisationsDansLeJeu": 7,
   "contenuMort": false
  },
  {
@@ -26110,8 +26128,8 @@
  },
  {
   "stat": "WorldUnclaimRequiresOwnership_?",
-  "titre": "Mount Unclaim Require Ownership",
-  "description": "Mount Unclaim Require Ownership",
+  "titre": "Mount Unclaim Requires Ownership",
+  "description": "Mount Unclaim Requires Ownership",
   "categorie": "World",
   "masqueeUI": true,
   "utilisationsDansLeJeu": 0,

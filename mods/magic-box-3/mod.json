@@ -1,0 +1,18 @@
+{
+  "name": "Magic Box 3",
+  "author": "Gods Of Icarus Lab",
+  "kind": "pak",
+  "card": "card.png",
+  "summary": "Machines, gadgets and tools in magic boxes.",
+  "match": "magic-box-3_*_P.pak",
+  "github": "SnotGit/gods-of-icarus-mods",
+  "server": true,
+  "replaces": [
+    "machinary-boxes_*_P.pak"
+  ],
+  "pack": [
+    "magic-box/machinary",
+    "magic-box/gadgets",
+    "magic-box/tools"
+  ]
+}

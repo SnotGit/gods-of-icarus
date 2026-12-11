@@ -1,0 +1,11 @@
+orbital-pets\lizards - loadout contents:
+
+- Cryogenically Frozen Spotted Lizard
+- Cryogenically Frozen Blue Lizard
+- Cryogenically Frozen Green Lizard
+- Cryogenically Frozen Grey Lizard
+- Cryogenically Frozen Red Lizard
+- Cryogenically Frozen Striped Lizard
+- Cryogenically Frozen Yellow Lizard
+- Cryogenically Frozen Mottled Lizard
+- Cryogenically Frozen Ghost Lizard

@@ -5,3 +5,4 @@ npc - loadout contents:
 - Chief Fisheries Officer Dunski
 - Predator Control Specialist Liardet
 - Norex Liaison 'Agent'
+- Wildlife Trader Mills

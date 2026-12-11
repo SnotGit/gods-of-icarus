@@ -7,3 +7,5 @@ orbital-pets\dogs - loadout contents:
 - Cryogenically Frozen Pug
 - Cryogenically Frozen French Bulldog
 - Cryogenically Frozen Border Collie
+- Cryogenically Frozen Tan Laika
+- Cryogenically Frozen Brown Laika

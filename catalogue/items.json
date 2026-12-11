@@ -5569,6 +5569,42 @@
   "description": "A rudimentary shield that can be used to block incoming attacks."
  },
  {
+  "rowName": "Chain_Link_Floor",
+  "nom": "Chain-Link Floor",
+  "categorie": "Construction",
+  "tags": [
+   "Building.Concrete"
+  ],
+  "poids": 2000,
+  "maxStack": 20,
+  "deployable": false,
+  "description": "A durable woven-wire floor panel used to construct secure animal enclosures."
+ },
+ {
+  "rowName": "Chain_Link_Ramp",
+  "nom": "Chain-Link Ramp",
+  "categorie": "Construction",
+  "tags": [
+   "Building.Concrete"
+  ],
+  "poids": 2000,
+  "maxStack": 20,
+  "deployable": false,
+  "description": "A durable woven-wire ramp panel used to construct secure animal enclosures."
+ },
+ {
+  "rowName": "Chain_Link_Wall",
+  "nom": "Chain-Link Wall",
+  "categorie": "Construction",
+  "tags": [
+   "Building.Concrete"
+  ],
+  "poids": 2000,
+  "maxStack": 20,
+  "deployable": false,
+  "description": "A durable woven-wire fence panel used to construct secure animal enclosures."
+ },
+ {
   "rowName": "ClayBrick_Advanced_Beam_Set",
   "nom": "Clay Brick Advanced Beams",
   "categorie": "Construction",
@@ -6287,6 +6323,42 @@
   "maxStack": 20,
   "deployable": false,
   "description": "A fully transparent, mullioned wall section."
+ },
+ {
+  "rowName": "Heavy_Glass_Floor",
+  "nom": "Fortified Glass Floor",
+  "categorie": "Construction",
+  "tags": [
+   "Building.Glass.Tempered"
+  ],
+  "poids": 100,
+  "maxStack": 20,
+  "deployable": false,
+  "description": "Thick, laminated glass building pieces engineered to provide clear visibility alongside high structural durability."
+ },
+ {
+  "rowName": "Heavy_Glass_Ramp",
+  "nom": "Fortified Glass Ramp",
+  "categorie": "Construction",
+  "tags": [
+   "Building.Glass.Tempered"
+  ],
+  "poids": 100,
+  "maxStack": 20,
+  "deployable": false,
+  "description": "Thick, laminated glass building pieces engineered to provide clear visibility alongside high structural durability."
+ },
+ {
+  "rowName": "Heavy_Glass_Wall",
+  "nom": "Fortified Glass Wall",
+  "categorie": "Construction",
+  "tags": [
+   "Building.Glass.Tempered"
+  ],
+  "poids": 100,
+  "maxStack": 20,
+  "deployable": false,
+  "description": "Thick, laminated glass building pieces engineered to provide clear visibility alongside high structural durability."
  },
  {
   "rowName": "Ice_Advanced_Beam_Set",
@@ -8585,6 +8657,20 @@
   "meteoSensible": true
  },
  {
+  "rowName": "Birdhouse",
+  "nom": "Birdhouse",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Paintable",
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 1000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A small wooden nesting box designed as a decorative prop for enclosures and homesteads.",
+  "meteoSensible": false
+ },
+ {
   "rowName": "Black_Wolf_Trophy",
   "nom": "Running Black Wolf Trophy",
   "categorie": "Decoration",
@@ -9036,6 +9122,62 @@
   "deployable": true,
   "description": "Contains a lot of formulas and something related to exotics.",
   "meteoSensible": true
+ },
+ {
+  "rowName": "Bunny_Trophy_A1",
+  "nom": "White Long-Haired Bunny Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Bunny.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Bunny_Trophy_A2",
+  "nom": "Black Long-Haired Bunny Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Bunny Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Bunny_Trophy_B1",
+  "nom": "Spotted Bunny Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Bunny.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Butterfly_Hutch",
+  "nom": "Butterfly Hutch",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Paintable",
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 1000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A decorative enclosure designed to house fluttering insects inside animal pens or gardens.",
+  "meteoSensible": false
  },
  {
   "rowName": "Calf_Trophy",
@@ -9858,6 +10000,84 @@
   "meteoSensible": false
  },
  {
+  "rowName": "Faux_Log",
+  "nom": "Faux Log",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 5000,
+  "maxStack": 5,
+  "deployable": true,
+  "description": "A sculpted synthetic log designed as a decorative shelter and enrichment prop for tamed animals.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Faux_Rock_Arctic",
+  "nom": "Faux Arctic Boulder",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 5000,
+  "maxStack": 5,
+  "deployable": true,
+  "description": "A lightweight, hollow rock replica crafted to provide natural-looking cover and enrichment inside animal enclosures.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Faux_Rock_Desert",
+  "nom": "Faux Desert Boulder",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 5000,
+  "maxStack": 5,
+  "deployable": true,
+  "description": "A lightweight, hollow rock replica crafted to provide natural-looking cover and enrichment inside animal enclosures.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Faux_Rock_Forest",
+  "nom": "Faux Forest Boulder",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 5000,
+  "maxStack": 5,
+  "deployable": true,
+  "description": "A lightweight, hollow rock replica crafted to provide natural-looking cover and enrichment inside animal enclosures.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Faux_Rock_Mossy",
+  "nom": "Faux Swamp Boulder",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 5000,
+  "maxStack": 5,
+  "deployable": true,
+  "description": "A lightweight, hollow rock replica crafted to provide natural-looking cover and enrichment inside animal enclosures.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Faux_Rock_Volcanic",
+  "nom": "Faux Volcanic Boulder",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 5000,
+  "maxStack": 5,
+  "deployable": true,
+  "description": "A lightweight, hollow rock replica crafted to provide natural-looking cover and enrichment inside animal enclosures.",
+  "meteoSensible": false
+ },
+ {
   "rowName": "Fireplace_Chimney_Cap",
   "nom": "Chimney Cap",
   "categorie": "Decoration",
@@ -9897,6 +10117,34 @@
   "meteoSensible": false
  },
  {
+  "rowName": "Fish_Pond",
+  "nom": "Fish Pond",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Deployable.Fish.Aquarium",
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 35000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A decorative habitat for your aquatic friends.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Fish_Pond_Large",
+  "nom": "Large Fish Pond",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Deployable.Fish.Aquarium",
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 70000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A large decorative habitat for your aquatic friends.",
+  "meteoSensible": false
+ },
+ {
   "rowName": "Fish_Wall_Mount",
   "nom": "Fish Trophy Mount",
   "categorie": "Decoration",
@@ -9920,6 +10168,61 @@
   "maxStack": 1,
   "deployable": true,
   "description": "The mounted remains of a Ravager.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Fox_Trophy_A1",
+  "nom": "Red Fox Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A mounted Fox Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Fox_Trophy_A2",
+  "nom": "White Fox Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A mounted Fox Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Fox_Trophy_A3",
+  "nom": "Brown Fox Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A mounted Fox Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Garden_Waterfall",
+  "nom": "Garden Waterfall",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 50000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A self-circulating stone water feature crafted as a decorative prop for animal enclosures and courtyards.",
   "meteoSensible": false
  },
  {
@@ -11330,6 +11633,132 @@
   "meteoSensible": false
  },
  {
+  "rowName": "Lizard_Trophy_A1",
+  "nom": "Spotted Lizard Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Lizard Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Lizard_Trophy_A2",
+  "nom": "Blue Lizard Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Lizard Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Lizard_Trophy_A3",
+  "nom": "Green Lizard Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Lizard Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Lizard_Trophy_A4",
+  "nom": "Grey Lizard Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Lizard Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Lizard_Trophy_A5",
+  "nom": "Red Lizard Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Lizard Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Lizard_Trophy_A6",
+  "nom": "Striped Lizard Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Lizard Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Lizard_Trophy_A7",
+  "nom": "Yellow Lizard Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Lizard Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Lizard_Trophy_A8",
+  "nom": "Mottled Lizard Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Lizard Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Lizard_Trophy_A9",
+  "nom": "Ghost Lizard Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Lizard Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
   "rowName": "Mammoth_Trophy",
   "nom": "Woolly Mammoth Trophy",
   "categorie": "Decoration",
@@ -11662,6 +12091,18 @@
   "deployable": true,
   "description": "A mounted Arctic Skulk head.",
   "meteoSensible": false
+ },
+ {
+  "rowName": "Paint_Brush",
+  "nom": "Paint Brush",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Tool"
+  ],
+  "poids": 500,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A brush used to apply your choice of paint to specific pieces of furniture."
  },
  {
   "rowName": "Painting_Dark",
@@ -12394,7 +12835,7 @@
   "poids": 500,
   "maxStack": 5,
   "deployable": true,
-  "description": "A handy device that can be used to move cursor across a computer screen.",
+  "description": "A handy device that can be used to move a cursor across a computer screen.",
   "meteoSensible": false
  },
  {
@@ -13784,6 +14225,45 @@
   "meteoSensible": false
  },
  {
+  "rowName": "Terrarium_A",
+  "nom": "Leaf Terrarium",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A decorative terrarium for your home.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Terrarium_B",
+  "nom": "Cactus Terrarium",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A decorative terrarium for your home.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Terrarium_C",
+  "nom": "Rock Terrarium",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.PennedPals"
+  ],
+  "poids": 500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A decorative terrarium for your home.",
+  "meteoSensible": false
+ },
+ {
   "rowName": "Terrenus_Trophy",
   "nom": "Terrenus Trophy",
   "categorie": "Decoration",
@@ -13808,6 +14288,62 @@
   "deployable": true,
   "description": "An old toilet - rendered useless by the envirosuits.",
   "meteoSensible": false
+ },
+ {
+  "rowName": "Tortoise_Trophy_A1",
+  "nom": "Brown Tortoise Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Tortoise Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Tortoise_Trophy_A2",
+  "nom": "Spotted Tortoise Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Tortoise Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Tortoise_Trophy_A3",
+  "nom": "Orange Tortoise Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Tortoise Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
+ },
+ {
+  "rowName": "Tortoise_Trophy_A4",
+  "nom": "Green Tortoise Trophy",
+  "categorie": "Decoration",
+  "tags": [
+   "Item.Decoration.Trophy"
+  ],
+  "poids": 2500,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Mounted Tortoise Head.",
+  "meteoSensible": false,
+  "dlc": "Penned Pals Pack"
  },
  {
   "rowName": "Tundra_Deer_Trophy",
@@ -14853,6 +15389,19 @@
   "description": "Primes a Bull for mating. Once primed, will seek out and fertilize a nearby Cow."
  },
  {
+  "rowName": "Fertility_Serum_Mammoth_Arctic",
+  "nom": "Woolly Mammoth Fertility Serum",
+  "categorie": "Divers",
+  "tags": [
+   "Item.Husbandry.Serum",
+   "NPC.Mammoth.Arctic"
+  ],
+  "poids": 50,
+  "maxStack": 10,
+  "deployable": false,
+  "description": "Primes a Male Woolly Mammoth for mating. Once primed, will seek out and fertilize a nearby Female Woolly Mammoth."
+ },
+ {
   "rowName": "Fertility_Serum_Moa",
   "nom": "Moa Fertility Serum",
   "categorie": "Divers",
@@ -14933,7 +15482,7 @@
  },
  {
   "rowName": "Fertility_Serum_Tundra_Monkey",
-  "nom": "Gribber Fertility Serum",
+  "nom": "Gribbler Fertility Serum",
   "categorie": "Divers",
   "tags": [
    "Item.Husbandry.Serum",
@@ -14942,7 +15491,7 @@
   "poids": 50,
   "maxStack": 10,
   "deployable": false,
-  "description": "Primes a Male Gribber for mating. Once primed, will seek out and fertilize a nearby Female Gribber."
+  "description": "Primes a Male Gribbler for mating. Once primed, will seek out and fertilize a nearby Female Gribbler."
  },
  {
   "rowName": "Fertility_Serum_Tusker",
@@ -17293,26 +17842,6 @@
   "description": "An audio log left behind by someone."
  },
  {
-  "rowName": "Mission_Biochip_A",
-  "nom": "Biochip (Experiment 002)",
-  "categorie": "Divers",
-  "tags": [],
-  "poids": 200,
-  "maxStack": 1,
-  "deployable": false,
-  "description": "A small device which monitors biometrics of the creature it is implanted into."
- },
- {
-  "rowName": "Mission_Biotag",
-  "nom": "Biotag",
-  "categorie": "Divers",
-  "tags": [],
-  "poids": 200,
-  "maxStack": 50,
-  "deployable": false,
-  "description": "A small device which monitors biometrics of the creature it is implanted into."
- },
- {
   "rowName": "Mission_Broken_Prototype_Laser",
   "nom": "Broken MK-200 Laser Parts",
   "categorie": "Divers",
@@ -17361,17 +17890,40 @@
   "description": "A USB drive with the plans for an Upgraded Communication Device"
  },
  {
-  "rowName": "Mission_DNA_HomogenizedSample",
-  "nom": "Homogenized Sample",
+  "rowName": "Mission_Cub_Cage",
+  "nom": "Bear Cub Cage",
   "categorie": "Divers",
   "tags": [
-   "GreatHunts.Ape.C.Item",
-   "Item.Equip.Quickbar"
+   "IgnoreValidation"
   ],
-  "poids": 10,
+  "poids": 5000,
   "maxStack": 1,
   "deployable": false,
-  "description": "Ground up sample of Garganutan tissue."
+  "description": "Can contain small creatures such as Bear Cubs."
+ },
+ {
+  "rowName": "Mission_Cub_Cage_Pickles",
+  "nom": "Bear Cub Cage (Pickles)",
+  "categorie": "Divers",
+  "tags": [
+   "IgnoreValidation"
+  ],
+  "poids": 10000,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A Bear Cub that was re-captured, ready to return home."
+ },
+ {
+  "rowName": "Mission_Cub_Cage_Teddy",
+  "nom": "Bear Cub Cage (Teddy)",
+  "categorie": "Divers",
+  "tags": [
+   "IgnoreValidation"
+  ],
+  "poids": 10000,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A Bear Cub that was re-captured, ready to return home."
  },
  {
   "rowName": "Mission_Damaged_Bioweapon_Sample",
@@ -17420,16 +17972,6 @@
   "maxStack": 1,
   "deployable": false,
   "description": "A container which used to hold stable Enzymes"
- },
- {
-  "rowName": "Mission_Enzyme_Virus",
-  "nom": "Enzyme Virus",
-  "categorie": "Divers",
-  "tags": [],
-  "poids": 200,
-  "maxStack": 100,
-  "deployable": false,
-  "description": "Modified Synthetic Enzymes for Experimentaiton."
  },
  {
   "rowName": "Mission_Flora_Biomatter_Sample",
@@ -17840,7 +18382,7 @@
   "poids": 10,
   "maxStack": 500,
   "deployable": false,
-  "description": "Paints lovingly crafted for Portrait Painting"
+  "description": "Paints lovingly crafted for Painting bags, certain deployables and portraits."
  },
  {
   "rowName": "Plant_Extract",
@@ -18434,7 +18976,7 @@
   "poids": 1000,
   "maxStack": 25,
   "deployable": false,
-  "description": "A torn wing fragment which is suprising tough."
+  "description": "A torn wing fragment which is surprisingly tough."
  },
  {
   "rowName": "Scanner_Cave",
@@ -18941,7 +19483,7 @@
   "poids": 250,
   "maxStack": 20,
   "deployable": false,
-  "description": "Uranium Metal that can be moulded to be used in for crafting."
+  "description": "Uranium Metal that can be moulded to be used in crafting."
  },
  {
   "rowName": "Uranium_Raw",
@@ -21235,6 +21777,25 @@
   }
  },
  {
+  "rowName": "NPC_Rancher",
+  "nom": "Wildlife Trader Mills",
+  "categorie": "Machines & bancs",
+  "tags": [
+   "Item.Bench"
+  ],
+  "poids": 20000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Prospector who will buy and trade creatures and their products.",
+  "meteoSensible": false,
+  "machine": {
+   "processing": "Rancher",
+   "abriRequis": false,
+   "milliwatts": 100000,
+   "fileAttente": 1
+  }
+ },
+ {
   "rowName": "Organic_Extractor",
   "nom": "Organic Extractor",
   "categorie": "Machines & bancs",
@@ -21641,7 +22202,7 @@
   "poids": 100,
   "maxStack": 10,
   "deployable": false,
-  "description": "A cloth bandage that steams bleeding, heals minor wounds, and prevents future wounds."
+  "description": "A cloth bandage that stems bleeding, heals minor wounds, and prevents future wounds."
  },
  {
   "rowName": "Blood_Thinning_Paste",
@@ -23235,6 +23796,486 @@
   "maxStack": 1,
   "deployable": false,
   "description": "An old harness fashioned into a jumpsuit for a very special dog. (A Laika dog accessory only)"
+ },
+ {
+  "rowName": "Pet_Bandana_Basic_Blue",
+  "nom": "Basic Blue Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Basic.Blue"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Basic_Green",
+  "nom": "Basic Green Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Basic.Green"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Basic_Red",
+  "nom": "Basic Red Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Basic.Red"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Basic_White",
+  "nom": "Basic White Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Basic.White"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern1_Blue",
+  "nom": "Paisley Blue Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern1.Blue"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern1_Green",
+  "nom": "Paisley Green Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern1.Green"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern1_Red",
+  "nom": "Paisley Red Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern1.Red"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern1_White",
+  "nom": "Paisley White Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern1.White"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern2_Blue",
+  "nom": "Tribal Blue Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern2.Blue"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern2_Green",
+  "nom": "Tribal Green Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern2.Green"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern2_Red",
+  "nom": "Tribal Red Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern2.Red"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern2_White",
+  "nom": "Tribal White Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern2.White"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern3_Blue",
+  "nom": "Striped Blue Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern3.Blue"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern3_Green",
+  "nom": "Striped Green Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern3.Green"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern3_Red",
+  "nom": "Striped Red Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern3.Red"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern3_White",
+  "nom": "Striped White Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern3.White"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern4_Blue",
+  "nom": "Wavy Blue Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern4.Blue"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern4_Green",
+  "nom": "Wavy Green Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern4.Green"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern4_Red",
+  "nom": "Wavy Red Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern4.Red"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Bandana_Pattern4_White",
+  "nom": "Wavy White Pet Bandana",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Bandana.Pattern4.White"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Basic_Black",
+  "nom": "Basic Black Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Basic.Black"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Basic_Blue",
+  "nom": "Basic Blue Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Basic.Blue"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Basic_Brown",
+  "nom": "Basic Brown Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Basic.Brown"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Basic_Cyan",
+  "nom": "Basic Cyan Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Basic.Cyan"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Basic_Green",
+  "nom": "Basic Green Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Basic.Green"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Basic_Pink",
+  "nom": "Basic Pink Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Basic.Pink"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Basic_Red",
+  "nom": "Basic Red Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Basic.Red"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Basic_White",
+  "nom": "Basic White Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Basic.White"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_Black_Black",
+  "nom": "Studded Black Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.Black.Black"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_Black_Gold",
+  "nom": "Studded Black & Gold Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.Black.Gold"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_Black_Silver",
+  "nom": "Studded Black & Silver Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.Black.Silver"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_Brown_Black",
+  "nom": "Studded Brown & Black Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.Brown.Black"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_Brown_Gold",
+  "nom": "Studded Brown & Gold Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.Brown.Gold"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_Brown_Silver",
+  "nom": "Studded Brown & Silver Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.Brown.Silver"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_Pink_Black",
+  "nom": "Studded Pink & Black Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.Pink.Black"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_Pink_Gold",
+  "nom": "Studded Pink & Gold Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.Pink.Gold"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_Pink_Silver",
+  "nom": "Studded Pink & Silver Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.Pink.Silver"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_White_Black",
+  "nom": "Studded White & Black Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.White.Black"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_White_Gold",
+  "nom": "Studded White & Gold Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.White.Gold"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
+ },
+ {
+  "rowName": "Pet_Collar_Studded_White_Silver",
+  "nom": "Studded White & Silver Pet Collar",
+  "categorie": "Montures & selles",
+  "tags": [
+   "Item.Mount.Accessory.Collar.Studded.White.Silver"
+  ],
+  "poids": 250,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A fashionable accessory for your favourite friend."
  },
  {
   "rowName": "Prop_Saddle_Bag",
@@ -26023,7 +27064,7 @@
   "poids": 1000,
   "maxStack": 1,
   "deployable": false,
-  "description": "A sickle which emits heats thanks to its obsidian core."
+  "description": "A sickle which emits heat thanks to its obsidian core."
  },
  {
   "rowName": "Meta_Sickle_Inaris_03",
@@ -27320,6 +28361,19 @@
   "description": "A collection of 100 Platinum Ore collected by another prospector for you. \\'CONSUME\\' to open bundle."
  },
  {
+  "rowName": "Meta_Resource_Pack_Ren",
+  "nom": "UDA Ren Resource Supply",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package.Resource"
+  ],
+  "poids": 10000,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A collection of 100 Ren collected by another prospector for you. \\'CONSUME\\' to open bundle."
+ },
+ {
   "rowName": "Meta_Resource_Pack_Ruby",
   "nom": "UDA Crystallized Ruby Resource Supply",
   "categorie": "Packs orbitaux",
@@ -27448,6 +28502,51 @@
   "maxStack": 1,
   "deployable": false,
   "description": "A basic kit which allows the starting up of a beehive, including Queen Bees, Bees and Honeycomb."
+ },
+ {
+  "rowName": "Workshop_Bunny_A1",
+  "nom": "Cryogenically Frozen White Long-Haired Bunny",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A bunny rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Bunny_A2",
+  "nom": "Cryogenically Frozen Black Long-Haired Bunny",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A bunny rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Bunny_B1",
+  "nom": "Cryogenically Frozen Spotted Bunny",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A bunny rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
  },
  {
   "rowName": "Workshop_Calf",
@@ -27748,6 +28847,51 @@
   "description": "Provides the best healing Xigo can offer, treating most wounds, poisons\\', bacterial and parasitic infections instantly. Consume for a pack of 5 Xigo Quick-Fix Kits"
  },
  {
+  "rowName": "Workshop_Fox_A1",
+  "nom": "Cryogenically Frozen Red Fox",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A fox rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Fox_A2",
+  "nom": "Cryogenically Frozen White Fox",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A fox rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Fox_A3",
+  "nom": "Cryogenically Frozen Brown Fox",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A fox rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
   "rowName": "Workshop_Horse_A1",
   "nom": "Cryogenically Frozen Brown Horse",
   "categorie": "Packs orbitaux",
@@ -27838,6 +28982,141 @@
   "meteoSensible": false
  },
  {
+  "rowName": "Workshop_Lizard_A1",
+  "nom": "Cryogenically Frozen Spotted Lizard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A lizard rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Lizard_A2",
+  "nom": "Cryogenically Frozen Blue Lizard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A lizard rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Lizard_A3",
+  "nom": "Cryogenically Frozen Green Lizard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A lizard rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Lizard_A4",
+  "nom": "Cryogenically Frozen Grey Lizard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A lizard rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Lizard_A5",
+  "nom": "Cryogenically Frozen Red Lizard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A lizard rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Lizard_A6",
+  "nom": "Cryogenically Frozen Striped Lizard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A lizard rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Lizard_A7",
+  "nom": "Cryogenically Frozen Yellow Lizard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A lizard rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Lizard_A8",
+  "nom": "Cryogenically Frozen Mottled Lizard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A lizard rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Lizard_A9",
+  "nom": "Cryogenically Frozen Ghost Lizard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A lizard rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
   "rowName": "Workshop_Piglet_Female",
   "nom": "Cryogenically Frozen Piglet (Female)",
   "categorie": "Packs orbitaux",
@@ -27893,6 +29172,66 @@
   "maxStack": 1,
   "deployable": true,
   "description": "A Sheep preserved in a cryogenic stasis that can be deployed and defrosted on planet.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Tortoise_A1",
+  "nom": "Cryogenically Frozen Brown Tortoise",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Tortoise rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Tortoise_A2",
+  "nom": "Cryogenically Frozen Spotted Tortoise",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Tortoise rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Tortoise_A3",
+  "nom": "Cryogenically Frozen Orange Tortoise",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Tortoise rescued from an orbital lab, frozen and waiting for its new owner.",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Workshop_Tortoise_A4",
+  "nom": "Cryogenically Frozen Green Tortoise",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Animal",
+   "Item.Meta.Package",
+   "Item.Meta.Consumable"
+  ],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Tortoise rescued from an orbital lab, frozen and waiting for its new owner.",
   "meteoSensible": false
  },
  {
@@ -28262,6 +29601,20 @@
   "description": "A sleek and minimalist metal wall shelf.",
   "meteoSensible": false,
   "dlc": "Industrial Furniture Pack"
+ },
+ {
+  "rowName": "Mission_Animal_Tracker",
+  "nom": "Animal Tracker",
+  "categorie": "Rangements",
+  "tags": [
+   "Item.Decoration.Lab",
+   "Buildblocker.Ignore"
+  ],
+  "poids": 10000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A tracker used to locate tagged animals.",
+  "meteoSensible": false
  },
  {
   "rowName": "Mission_Prototype_Printed_Crate",
@@ -29047,6 +30400,42 @@
   "description": "The remains of a mighty bull."
  },
  {
+  "rowName": "Bunny_Head_A1",
+  "nom": "White Long-Haired Bunny Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Bunny."
+ },
+ {
+  "rowName": "Bunny_Head_A2",
+  "nom": "Black Long-Haired Bunny Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Bunny."
+ },
+ {
+  "rowName": "Bunny_Head_B1",
+  "nom": "Spotted Bunny Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Bunny."
+ },
+ {
   "rowName": "Calf_Head",
   "nom": "Calf Vestige",
   "categorie": "Trophees & vestiges",
@@ -29482,6 +30871,42 @@
   "description": "A preserved memory of a huge beast."
  },
  {
+  "rowName": "Fox_Head_A1",
+  "nom": "Red Fox Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Fox."
+ },
+ {
+  "rowName": "Fox_Head_A2",
+  "nom": "White Fox Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Fox."
+ },
+ {
+  "rowName": "Fox_Head_A3",
+  "nom": "Brown Fox Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Fox."
+ },
+ {
   "rowName": "Geothermal_Bat_Head",
   "nom": "Sulfur Vesper Vestige",
   "categorie": "Trophees & vestiges",
@@ -29732,6 +31157,114 @@
   "maxStack": 5,
   "deployable": false,
   "description": "A preserved memory of a once-great Ignari."
+ },
+ {
+  "rowName": "Lizard_Head_A1",
+  "nom": "Spotted Lizard Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Lizard."
+ },
+ {
+  "rowName": "Lizard_Head_A2",
+  "nom": "Blue Lizard Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Lizard."
+ },
+ {
+  "rowName": "Lizard_Head_A3",
+  "nom": "Green Lizard Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Lizard."
+ },
+ {
+  "rowName": "Lizard_Head_A4",
+  "nom": "Grey Lizard Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Lizard."
+ },
+ {
+  "rowName": "Lizard_Head_A5",
+  "nom": "Red Lizard Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Lizard."
+ },
+ {
+  "rowName": "Lizard_Head_A6",
+  "nom": "Striped Lizard Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Lizard."
+ },
+ {
+  "rowName": "Lizard_Head_A7",
+  "nom": "Yellow Lizard Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Lizard."
+ },
+ {
+  "rowName": "Lizard_Head_A8",
+  "nom": "Mottled Lizard Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Lizard."
+ },
+ {
+  "rowName": "Lizard_Head_A9",
+  "nom": "Ghost Lizard Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Lizard."
  },
  {
   "rowName": "Mammoth_Head",
@@ -30298,6 +31831,54 @@
   "description": "A preserved memory of a once-great Terrenus."
  },
  {
+  "rowName": "Tortoise_Head_A1",
+  "nom": "Brown Tortoise Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Tortoise."
+ },
+ {
+  "rowName": "Tortoise_Head_A2",
+  "nom": "Spotted Tortoise Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Tortoise."
+ },
+ {
+  "rowName": "Tortoise_Head_A3",
+  "nom": "Orange Tortoise Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Tortoise."
+ },
+ {
+  "rowName": "Tortoise_Head_A4",
+  "nom": "Green Tortoise Vestige",
+  "categorie": "Trophees & vestiges",
+  "tags": [
+   "Item.Vestige.Common"
+  ],
+  "poids": 1000,
+  "maxStack": 5,
+  "deployable": false,
+  "description": "A preserved memory of a Tortoise."
+ },
+ {
   "rowName": "Tundra_Deer_Head",
   "nom": "Drosik Vestige",
   "categorie": "Trophees & vestiges",
@@ -30824,6 +32405,17 @@
   "maxStack": 5,
   "deployable": true,
   "description": "An old sign for the Ruaumoko Base in the Ashlands",
+  "meteoSensible": false
+ },
+ {
+  "rowName": "Captured_Juvenile_Bear",
+  "nom": "Captured Bear Cub",
+  "categorie": "Utilitaires deployables",
+  "tags": [],
+  "poids": 5000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A Bear Cub that was captured by a UDA Specialist.",
   "meteoSensible": false
  },
  {
@@ -32741,7 +34333,7 @@
   "poids": 10000,
   "maxStack": 1,
   "deployable": true,
-  "description": "A Table for Speciments to be Placed and Examined.",
+  "description": "A Table for Specimens to be Placed and Examined.",
   "meteoSensible": false
  },
  {
@@ -33931,6 +35523,20 @@
   "meteoSensible": false
  },
  {
+  "rowName": "Workshop_Dehumidifier",
+  "nom": "MXC Dehumidifier",
+  "categorie": "Utilitaires deployables",
+  "tags": [
+   "Item.Deployable.Climate.Dehumidifier",
+   "Item.Meta"
+  ],
+  "poids": 20000,
+  "maxStack": 1,
+  "deployable": true,
+  "description": "A handy piece of equipment that runs off of a Hydrazine canister. Supports extended cave habitation by providing protection against cavern-dwelling parasites.",
+  "meteoSensible": false
+ },
+ {
   "rowName": "Workshop_Heater",
   "nom": "MXC Camping Heater",
   "categorie": "Utilitaires deployables",
@@ -33943,6 +35549,49 @@
   "deployable": true,
   "description": "A convenient heating solution for a prospector on the go.",
   "meteoSensible": false
+ },
+ {
+  "rowName": "Mission_Biochip_A",
+  "nom": "Biochip (Experiment 002)",
+  "categorie": "Divers",
+  "tags": [],
+  "poids": 200,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A small device which monitors biometrics of the creature it is implanted into."
+ },
+ {
+  "rowName": "Mission_Biotag",
+  "nom": "Biotag",
+  "categorie": "Divers",
+  "tags": [],
+  "poids": 200,
+  "maxStack": 50,
+  "deployable": false,
+  "description": "A small device which monitors biometrics of the creature it is implanted into."
+ },
+ {
+  "rowName": "Mission_DNA_HomogenizedSample",
+  "nom": "Homogenized Sample",
+  "categorie": "Divers",
+  "tags": [
+   "GreatHunts.Ape.C.Item",
+   "Item.Equip.Quickbar"
+  ],
+  "poids": 10,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Ground up sample of Garganutan tissue."
+ },
+ {
+  "rowName": "Mission_Enzyme_Virus",
+  "nom": "Enzyme Virus",
+  "categorie": "Divers",
+  "tags": [],
+  "poids": 200,
+  "maxStack": 100,
+  "deployable": false,
+  "description": "Modified Synthetic Enzymes for Experimentaiton."
  },
  {
   "rowName": "GOI_Composite_Wall",
@@ -40323,5 +41972,369 @@
   "deployable": false,
   "description": "A suit trialled by the unlucky colonists fo Group 15.",
   "meteoSensible": false
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Masonry_Bench_T3",
+  "nom": "Advanced Masonry Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Advanced Masonry Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Carpentry_Bench",
+  "nom": "Carpentry Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Carpentry Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Concrete_Furnace_V2",
+  "nom": "Concrete Furnace",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Concrete Furnace."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Electric_Furnace_Large",
+  "nom": "Electric Furnace",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Electric Furnace."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Electric_Furnace",
+  "nom": "Electric Furnace",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Electric Furnace."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Anvil_Bench_T4_v2",
+  "nom": "Foundry",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Foundry."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Carpentry_Bench_T4",
+  "nom": "Electric Carpentry Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Electric Carpentry Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Masonry_Bench_T4",
+  "nom": "Electric Masonry Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Electric Masonry Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Electric_Armor_Bench",
+  "nom": "Electric Textiles Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Electric Textiles Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Chemistry_Bench",
+  "nom": "Chemistry Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Chemistry Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Glassworking_Bench_V2",
+  "nom": "Glassworking Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Glassworking Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Fabricator",
+  "nom": "Fabricator",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Fabricator."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Manufacturer",
+  "nom": "Manufacturer",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Manufacturer."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Material_Processor",
+  "nom": "Material Processor",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Material Processor."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Polymerizer",
+  "nom": "Polymerizer",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Polymerizer."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Cement_Mixer",
+  "nom": "Cement Mixer",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Cement Mixer."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Rustic_Decoration_Bench",
+  "nom": "Decoration Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Decoration Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Water_Purifier_T4",
+  "nom": "Electric Water Purifier",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Electric Water Purifier."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Battery_Shelf_T4",
+  "nom": "Advanced Battery Rack",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Advanced Battery Rack."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Solar_Panel",
+  "nom": "Solar Panel",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Solar Panel."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Flat_Solar_Panel",
+  "nom": "Flat Solar Panel",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "5 Flat Solar Panel."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Uranium_Generator",
+  "nom": "Nuclear Reactor",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Nuclear Reactor."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Uranium_Converter",
+  "nom": "Nuclear Centrifuge",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Nuclear Centrifuge."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Tesla_Coil",
+  "nom": "Tesla Coil",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Tesla Coil."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Advanced_Exotic_Delivery_Interface",
+  "nom": "Advanced Orbital Exchange Interface",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Advanced Orbital Exchange Interface."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Landing_Pad_Player",
+  "nom": "Dropship Landing Pad",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Dropship Landing Pad."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_SplineTool_Water",
+  "nom": "Water Pipe Tool",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Water Pipe Tool."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_SplineTool_Electricity",
+  "nom": "Electricity Tool",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Electricity Tool."
  }
 ]

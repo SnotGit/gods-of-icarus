@@ -1,0 +1,6 @@
+orbital-pets\tortoises - loadout contents:
+
+- Cryogenically Frozen Brown Tortoise
+- Cryogenically Frozen Spotted Tortoise
+- Cryogenically Frozen Orange Tortoise
+- Cryogenically Frozen Green Tortoise

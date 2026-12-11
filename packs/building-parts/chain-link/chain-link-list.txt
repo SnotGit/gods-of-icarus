@@ -1,0 +1,5 @@
+building-parts\chain-link - loadout contents:
+
+- Chain-Link Wall x20
+- Chain-Link Floor x20
+- Chain-Link Ramp x20

@@ -1221,6 +1221,27 @@
   "craftable": false
  },
  {
+  "rowName": "Fish_Paste_Lure",
+  "nom": "Fish Paste Lure",
+  "description": "",
+  "effets": [
+   {
+    "stat": "BaseChanceToCatchUniqueFish_+%",
+    "valeur": 50
+   },
+   {
+    "stat": "BaseCaughtSaltwaterFishQuality_+%",
+    "valeur": 10
+   },
+   {
+    "stat": "BaseFishingCaptureZoneSize_+%",
+    "valeur": 10
+   }
+  ],
+  "legalSur": "aucune (injection d'instance seulement)",
+  "craftable": false
+ },
+ {
   "rowName": "Frosted",
   "nom": "Frosted",
   "description": "",

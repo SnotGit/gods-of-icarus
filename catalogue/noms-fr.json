@@ -2271,14 +2271,6 @@
   "en": "Elephant Tusk",
   "fr": "Défense d'éléphant"
  },
- "Enemy_Turret_Flamethrower": {
-  "en": "Blackmarket Automative Defence Turret (Flamethrower)",
-  "fr": "Tourelle de défense automatique du marché noir (lance-flammes)"
- },
- "Enemy_Turret_Pistol": {
-  "en": "Blackmarket Automative Defence Turret (Pistol)",
-  "fr": "Tourelle de défense automatique du marché noir (pistolet)"
- },
  "Envirosuit_Deluxe": {
   "en": "First Cohort Envirosuit",
   "fr": "Exocombinaison Première Cohorte"
@@ -5464,10 +5456,6 @@
   "en": "Fiber Farming Packet",
   "fr": "Pack d'agriculture : Fibre"
  },
- "Meta_Firewhacker_Printed": {
-  "en": "MXC Firewhacker",
-  "fr": "Brûleur de feu MXC"
- },
  "Meta_Fishfinder": {
   "en": "FISH",
   "fr": "POISSON"
@@ -5816,6 +5804,10 @@
   "en": "UDA Platinum Ore Resource Supply",
   "fr": "Approvisionnement UDA en Platine"
  },
+ "Meta_Resource_Pack_Ren": {
+  "en": "UDA Ren Resource Supply",
+  "fr": "Approvisionnement UDA en Ren"
+ },
  "Meta_Resource_Pack_Scoria": {
   "en": "UDA Scoria Resource Supply",
   "fr": "Approvisionnement UDA en Scories"
@@ -6160,14 +6152,6 @@
   "en": "Partially Frozen Audio Log",
   "fr": "Journal audio partiellement gelé"
  },
- "Mission_Biochip_A": {
-  "en": "Biochip (Experiment 002)",
-  "fr": "Bio‑puce (Expérience 002)"
- },
- "Mission_Biotag": {
-  "en": "Biotag",
-  "fr": "Biobalise"
- },
  "Mission_Broken_Prototype_Laser": {
   "en": "Broken MK-200 Laser Parts",
   "fr": "Morceaux d'un Laser MK-200 Cassé"
@@ -6199,10 +6183,6 @@
  "Mission_Communication_Device_T4": {
   "en": "Encrypted Satellite Upgrade",
   "fr": "Mise à niveau du satellite crypté"
- },
- "Mission_DNA_HomogenizedSample": {
-  "en": "Homogenized Sample",
-  "fr": "Échantillon homogénéisé"
  },
  "Mission_Damaged_Bioweapon_Sample": {
   "en": "Damaged Bio-weapon Sample",
@@ -6239,10 +6219,6 @@
  "Mission_Enzyme_Propogation_Unit_Craftable": {
   "en": "Enzyme Propagation Unit",
   "fr": "Unité de propagation enzymatique"
- },
- "Mission_Enzyme_Virus": {
-  "en": "Enzyme Virus",
-  "fr": "Virus enzymatique"
  },
  "Mission_Examination_Table": {
   "en": "Examination Table",
@@ -6571,14 +6547,6 @@
  "Paints": {
   "en": "Paints",
   "fr": "Peintures"
- },
- "Pickaxe_Attachment_BauxiteYield_1": {
-  "en": "Aluminum Attachment",
-  "fr": "Module pour l'aluminium"
- },
- "Pickaxe_Attachment_BauxiteYield_2": {
-  "en": "Specialist Aluminum Attachment",
-  "fr": "Module pour Aluminium du Spécialiste"
  },
  "Pickaxe_Attachment_Copper_Yield_1": {
   "en": "Copper Attachment",
@@ -8489,10 +8457,6 @@
   "en": "Seed Harvesting Attachment",
   "fr": "Module de récolte de graines"
  },
- "Seed_Oil": {
-  "en": "Vegetable Oil",
-  "fr": "Huile végétale"
- },
  "Seed_Pouch": {
   "en": "Seed Pouch",
   "fr": "Pochette de graines"
@@ -9220,10 +9184,6 @@
   "en": "Terrenus Trophy",
   "fr": "Trophée de Terrenus"
  },
- "Tesla_Coil": {
-  "en": "Automated Defense System: Tesla Coil",
-  "fr": "Système de défense automatisé : Bobine Tesla"
- },
  "Thatch_Beam": {
   "en": "Thatch Beam",
   "fr": "Poutre en chaume"
@@ -9455,10 +9415,6 @@
  "Tundra_Monkey_Trophy": {
   "en": "Gribbler Trophy",
   "fr": "Trophée de Gribbler"
- },
- "Turret_Pistol": {
-  "en": "Automated Defense System: Pistol",
-  "fr": "Système de défense automatisé : Pistolet"
  },
  "Tusker_Head": {
   "en": "Tusker Vestige",
@@ -9996,5 +9952,53 @@
  "Zebra_Trophy": {
   "en": "Zebra Trophy",
   "fr": "Trophée de Zèbre"
+ },
+ "Enemy_Turret_Flamethrower": {
+  "en": "Blackmarket Automative Defence Turret (Flamethrower)",
+  "fr": "Tourelle de défense automatique du marché noir (lance-flammes)"
+ },
+ "Enemy_Turret_Pistol": {
+  "en": "Blackmarket Automative Defence Turret (Pistol)",
+  "fr": "Tourelle de défense automatique du marché noir (pistolet)"
+ },
+ "Meta_Firewhacker_Printed": {
+  "en": "MXC Firewhacker",
+  "fr": "Brûleur de feu MXC"
+ },
+ "Mission_Biochip_A": {
+  "en": "Biochip (Experiment 002)",
+  "fr": "Bio‑puce (Expérience 002)"
+ },
+ "Mission_Biotag": {
+  "en": "Biotag",
+  "fr": "Biobalise"
+ },
+ "Mission_DNA_HomogenizedSample": {
+  "en": "Homogenized Sample",
+  "fr": "Échantillon homogénéisé"
+ },
+ "Mission_Enzyme_Virus": {
+  "en": "Enzyme Virus",
+  "fr": "Virus enzymatique"
+ },
+ "Pickaxe_Attachment_BauxiteYield_1": {
+  "en": "Aluminum Attachment",
+  "fr": "Module pour l'aluminium"
+ },
+ "Pickaxe_Attachment_BauxiteYield_2": {
+  "en": "Specialist Aluminum Attachment",
+  "fr": "Module pour Aluminium du Spécialiste"
+ },
+ "Seed_Oil": {
+  "en": "Vegetable Oil",
+  "fr": "Huile végétale"
+ },
+ "Tesla_Coil": {
+  "en": "Automated Defense System: Tesla Coil",
+  "fr": "Système de défense automatisé : Bobine Tesla"
+ },
+ "Turret_Pistol": {
+  "en": "Automated Defense System: Pistol",
+  "fr": "Système de défense automatisé : Pistolet"
  }
 }

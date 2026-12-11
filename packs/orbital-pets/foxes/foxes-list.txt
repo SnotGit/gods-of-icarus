@@ -1,0 +1,5 @@
+orbital-pets\foxes - loadout contents:
+
+- Cryogenically Frozen Red Fox
+- Cryogenically Frozen White Fox
+- Cryogenically Frozen Brown Fox
