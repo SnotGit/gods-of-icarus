@@ -1,5 +1,6 @@
 magic-box\building-parts\composite-clean - loadout contents:
 
+- Composite Building Kit
 - Wall
 - Wall Angled
 - Wall/Roof Curved

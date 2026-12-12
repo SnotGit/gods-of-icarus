@@ -1,0 +1,26 @@
+magic-box\workshop\kitchen\kitchen-furniture - loadout contents:
+
+- Refrigerator
+- Homestead Refrigerator
+- Marble Plumbed Sink
+- Electric Stove
+- Marble Kitchen Bench
+- Marble Kitchen Storage
+- Marble Kitchen Corner Bench
+- Homestead Medicine Bench
+- Homestead Kitchen Sink
+- Homestead Kitchen Stove
+- Homestead Iron Stove
+- Homestead Kitchen Bench
+- Homestead Kitchen Corner Bench
+- Homestead Kitchen Storage Block
+- Homestead Butchery Bench
+- Kitchen Bench
+- Biofuel Stove
+- Plumbed Sink
+- Kitchen Storage Block
+- Kitchen Corner Bench
+- Butchery Bench
+- Medicine Bench
+- Smoker
+- Salting Station

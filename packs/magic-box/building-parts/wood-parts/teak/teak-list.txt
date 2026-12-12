@@ -1,5 +1,6 @@
 magic-box\building-parts\wood-parts\teak - loadout contents:
 
+- Teak Building Kit
 - Floor
 - Ramp/Stairs
 - Wall

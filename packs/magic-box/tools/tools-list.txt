@@ -1,4 +1,0 @@
-magic-box\tools - loadout contents:
-
-- Water Pipe Tool
-- Electricity Tool

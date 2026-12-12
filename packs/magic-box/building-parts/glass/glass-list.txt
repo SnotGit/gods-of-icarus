@@ -1,5 +1,6 @@
 magic-box\building-parts\glass - loadout contents:
 
+- Glass Building Kit
 - Wall
 - Wall Angled
 - Wall/Roof Curved

@@ -1,5 +1,6 @@
 magic-box\building-parts\wood-parts\interior - loadout contents:
 
+- Interior Wood Building Kit
 - Wall
 - Wall Angled
 - Floor

@@ -1,5 +1,6 @@
 magic-box\building-parts\thatch - loadout contents:
 
+- Thatch Building Kit
 - Wall
 - Wall Angled
 - Floor

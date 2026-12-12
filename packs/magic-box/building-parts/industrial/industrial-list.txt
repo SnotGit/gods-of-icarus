@@ -1,5 +1,6 @@
 magic-box\building-parts\industrial - loadout contents:
 
+- Industrial Building Kit
 - Wall
 - Wall Angled
 - Roof

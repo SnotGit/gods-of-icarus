@@ -1,5 +1,6 @@
 magic-box\building-parts\wood-parts\smoked-oak - loadout contents:
 
+- Smoked Oak Building Kit
 - Floor
 - Ramp/Stairs
 - Wall

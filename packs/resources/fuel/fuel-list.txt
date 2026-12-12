@@ -1,0 +1,4 @@
+resources\fuel - loadout contents:
+
+- MXC Fuel Canister
+- Biofuel Can

@@ -1,5 +1,6 @@
 magic-box\building-parts\stone - loadout contents:
 
+- Stone Building Kit
 - Wall
 - Wall Angled
 - Wall/Roof Curved

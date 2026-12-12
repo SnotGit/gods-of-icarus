@@ -1,0 +1,3 @@
+resources\water - loadout contents:
+
+- Portable Water Tank

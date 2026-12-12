@@ -42336,5 +42336,1136 @@
   "maxStack": 1,
   "deployable": false,
   "description": "1 Electricity Tool."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Exotic_Uranium_Collector",
+  "nom": "Uranium Extraction Unit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Uranium Extraction Unit."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Uranium_Rod",
+  "nom": "Uranium Rod",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Uranium Rod."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Battery_Lantern",
+  "nom": "Battery Powered Lantern",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Battery Powered Lantern."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Lithium_Axe",
+  "nom": "Lithium Axe",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Lithium Axe."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Lithium_Pickaxe",
+  "nom": "Lithium Pickaxe",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Lithium Pickaxe."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Lithium_Sickle",
+  "nom": "Lithium Sickle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Lithium Sickle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Lithium_Knife",
+  "nom": "Lithium Knife",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Lithium Knife."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Meta_Knife_Inaris_Alpha",
+  "nom": "Inaris \\\"Ventura\\\" Knife",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Inaris \\\"Ventura\\\" Knife."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Meta_Knife_Inaris_Charlie",
+  "nom": "Inaris \\\"Crimson\\\" Knife",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Inaris \\\"Crimson\\\" Knife."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Meta_Hammer_Larkwell",
+  "nom": "Larkwell Martinez Hammer",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Larkwell Martinez Hammer."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Taxidermy_Knife",
+  "nom": "Taxidermy Knife",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Taxidermy Knife."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Refrigerator",
+  "nom": "Refrigerator",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Refrigerator."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Homestead_Refrigerator",
+  "nom": "Homestead Refrigerator",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Homestead Refrigerator."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Advanced_Kitchen_Sink",
+  "nom": "Marble Plumbed Sink",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Marble Plumbed Sink."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Electric_Stove",
+  "nom": "Electric Stove",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Electric Stove."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Advanced_Kitchen_Bench",
+  "nom": "Marble Kitchen Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Marble Kitchen Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Advanced_Kitchen_Storage",
+  "nom": "Marble Kitchen Storage",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Marble Kitchen Storage."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Advanced_Kitchen_Corner_Bench",
+  "nom": "Marble Kitchen Corner Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Marble Kitchen Corner Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Homestead_Kitchen_Herbalism",
+  "nom": "Homestead Medicine Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Homestead Medicine Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Homestead_Kitchen_Sink",
+  "nom": "Homestead Kitchen Sink",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Homestead Kitchen Sink."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Homestead_Kitchen_Stove",
+  "nom": "Homestead Kitchen Stove",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Homestead Kitchen Stove."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Homestead_Iron_Stove",
+  "nom": "Homestead Iron Stove",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Homestead Iron Stove."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Homestead_Kitchen_Bench",
+  "nom": "Homestead Kitchen Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Homestead Kitchen Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Homestead_Kitchen_Corner",
+  "nom": "Homestead Kitchen Corner Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Homestead Kitchen Corner Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Homestead_Kitchen_Storage",
+  "nom": "Homestead Kitchen Storage Block",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Homestead Kitchen Storage Block."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Homestead_Kitchen_Butchery",
+  "nom": "Homestead Butchery Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Homestead Butchery Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kitchen_Bench",
+  "nom": "Kitchen Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Kitchen Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kitchen_Stove",
+  "nom": "Biofuel Stove",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Biofuel Stove."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kitchen_Sink",
+  "nom": "Plumbed Sink",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Plumbed Sink."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kitchen_Storage",
+  "nom": "Kitchen Storage Block",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Kitchen Storage Block."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kitchen_Corner_Bench",
+  "nom": "Kitchen Corner Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Kitchen Corner Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Butchery_Bench",
+  "nom": "Butchery Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Butchery Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Medicine_Bench",
+  "nom": "Medicine Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Medicine Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Smoker_T3",
+  "nom": "Smoker",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Smoker."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Salting_Station",
+  "nom": "Salting Station",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Salting Station."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Eden_NPC_Chef",
+  "nom": "Food Shop",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Food Shop."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Eden_NPC_Farmer",
+  "nom": "Cultivation Specialist Henrickson",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Cultivation Specialist Henrickson."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Eden_NPC_Fisher",
+  "nom": "Chief Fisheries Officer Dunski",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Chief Fisheries Officer Dunski."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Eden_NPC_Hunter",
+  "nom": "Predator Control Specialist Liardet",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Predator Control Specialist Liardet."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Eden_NPC_Norex",
+  "nom": "Norex Liaison \\'Agent\\'",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Norex Liaison \\'Agent\\'."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_NPC_Rancher",
+  "nom": "Wildlife Trader Mills",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Wildlife Trader Mills."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Exposed_Ceiling_Light_Foggy",
+  "nom": "Frosted Light",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Frosted Light."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Shroud_Light",
+  "nom": "Shrouded Light",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Shrouded Light."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Single_Ceiling_Light",
+  "nom": "Caged Light",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Caged Light."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Basic_Ceiling_Light",
+  "nom": "Bunker Light",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Bunker Light."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Uranium_Raw",
+  "nom": "Raw Uranium",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Raw Uranium."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Wool",
+  "nom": "Wool",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "50 Wool."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Jerrycan",
+  "nom": "Biofuel Can",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Biofuel Can."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Portable_Tank_Water",
+  "nom": "Portable Water Tank",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Portable Water Tank."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Uranium",
+  "nom": "Uranium Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Nuclear Reactor, 1 Uranium Rod."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_NPC",
+  "nom": "NPC Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Food Shop, 1 Cultivation Specialist Henrickson, 1 Chief Fisheries Officer Dunski, 1 Predator Control Specialist Liardet, 1 Norex Liaison \\'Agent\\', 1 Wildlife Trader Mills."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Tool",
+  "nom": "Tool Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Lithium Axe, 1 Lithium Pickaxe, 1 Lithium Sickle, 1 Lithium Knife, 1 Inaris \\\"Ventura\\\" Knife, 1 Inaris \\\"Crimson\\\" Knife, 1 Larkwell Martinez Hammer, 1 Taxidermy Knife, 1 Electricity Tool, 1 Water Pipe Tool."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Lights",
+  "nom": "Lights Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Frosted Light, 10 Shrouded Light, 10 Caged Light, 10 Bunker Light."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Mineral",
+  "nom": "Mineral Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 UDA Wood Resource Supply, 1 UDA Stone Resource Supply, 1 UDA Silica Ore Resource Supply, 1 UDA Oxite Resource Supply, 1 UDA Sulfur Resource Supply, 1 UDA Iron Ore Resource Supply, 1 UDA Copper Ore Resource Supply, 1 UDA Gold Ore Resource Supply, 1 UDA Aluminium Ore Resource Supply, 1 UDA Platinum Ore Resource Supply, 1 UDA Titanium Ore Resource Supply, 1 UDA Lithium Ore Resource Supply, 1 UDA Crystallized Ruby Resource Supply, 1 UDA Obsidian Resource Supply, 1 UDA Scoria Resource Supply, 1 UDA Clay Resource Supply, 1 UDA Limestone Resource Supply, 1 UDA Dirt Resource Supply, 1 UDA Comet Coal Resource Supply, 1 UDA Synthetic Enzymes Resource Supply."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Marble_Kitchen",
+  "nom": "Marble Kitchen Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Marble Plumbed Sink, 1 Electric Stove, 1 Marble Kitchen Bench, 2 Refrigerator, 8 Marble Kitchen Storage, 2 Marble Kitchen Corner Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Homestead_Kitchen",
+  "nom": "Homestead Kitchen Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "2 Homestead Refrigerator, 1 Homestead Medicine Bench, 1 Homestead Kitchen Sink, 1 Homestead Kitchen Stove, 1 Homestead Iron Stove, 1 Homestead Kitchen Bench, 2 Homestead Kitchen Corner Bench, 8 Homestead Kitchen Storage Block, 1 Homestead Butchery Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Timber_Kitchen",
+  "nom": "Timber Kitchen Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Kitchen Bench, 1 Biofuel Stove, 1 Plumbed Sink, 8 Kitchen Storage Block, 2 Kitchen Corner Bench, 1 Butchery Bench, 1 Medicine Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Curing",
+  "nom": "Curing Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Smoker, 1 Salting Station."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Orbital",
+  "nom": "Orbital Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Advanced Orbital Exchange Interface, 1 Dropship Landing Pad."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Workshop",
+  "nom": "Workshop Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Advanced Masonry Bench, 1 Carpentry Bench, 1 Concrete Furnace, 1 Electric Furnace, 1 Electric Furnace, 1 Foundry, 1 Electric Carpentry Bench, 1 Electric Masonry Bench, 1 Electric Textiles Bench, 1 Chemistry Bench, 1 Glassworking Bench, 1 Fabricator, 1 Manufacturer, 1 Material Processor, 1 Polymerizer, 1 Cement Mixer, 1 Decoration Bench, 1 Electric Water Purifier, 1 Advanced Battery Rack, 1 Solar Panel, 5 Flat Solar Panel."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Aluminium",
+  "nom": "Aluminium Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Aluminium Wall, Aluminium Wall Angled, Aluminium Floor, Aluminium Roof/Ramp, Aluminium Roof Corner, Aluminium Halfpitches, Aluminium Halfpieces, Aluminium Beam, Aluminium Advanced Beams, Aluminium Trapdoor, Aluminium Door, Aluminium Railing, Aluminium Railing Gate, Aluminium Window."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Clay_Brick",
+  "nom": "Clay Brick Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Clay Brick Wall, Clay Brick Wall Angle, Clay Brick Wall/Roof Curved, Clay Brick Curved Wall Angles, Clay Brick Floor, Clay Brick Ramp, Clay Brick Roof Corner, Clay Brick Roof Curved Angle, Clay Brick Halfpitches, Clay Brick Halfpieces, Clay Brick Half Curved Wall, Clay Brick Beam, Clay Brick Advanced Beams, Clay Brick Curved Buildings, Clay Brick Diagonal Buildings, Steel Barred Trapdoor Hatch, Steel Barred Door, Steel Barred Railing, Steel Barred Railing Gate, Steel Barred Window."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Composite",
+  "nom": "Composite Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Composite Wall, Composite Wall Angled, Composite Wall/Roof Curved, Composite Curved Wall Angles, Composite Floor, Composite Roof, Composite Roof Corner, Composite Roof Curved Angle, Composite Halfpitches, Composite Halfpieces, Composite Beam, Composite Advanced Beams, Composite Curved Buildings, Composite Diagonal Buildings, Composite Trapdoor, Composite Door, Composite Window, Composite Railing A, Composite Railing B, Composite Railing C, Composite Railing Gate, Composite Ladder."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Smoked_Composite",
+  "nom": "Smoked Composite Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Smoked Composite Wall, Smoked Composite Wall Angled, Smoked Composite Wall/Roof Curved, Smoked Composite Curved Wall Angles, Smoked Composite Floor, Smoked Composite Roof, Smoked Composite Roof Corner, Smoked Composite Roof Curved Angle, Smoked Composite Halfpitches, Smoked Composite Halfpieces, Smoked Composite Beam, Smoked Composite Advanced Beams, Smoked Composite Curved Buildings, Smoked Composite Diagonal Buildings, Smoked Composite Trapdoor, Smoked Composite Door, Smoked Composite Window, Smoked Composite Railing A, Smoked Composite Railing B, Smoked Composite Railing C, Smoked Composite Railing Gate, Smoked Composite Ladder."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Concrete",
+  "nom": "Concrete Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Concrete Wall, Concrete Wall Angled, Concrete Wall/Roof Curved, Concrete Curved Wall Angles, Concrete Floor, Concrete Frame, Concrete Ramp/Stairs, Steel Roofing, Concrete Roof Curved Angle, Concrete Halfpitches, Concrete Halfpieces, Concrete Half Curved Wall, Concrete Beam, Concrete Advanced Beams, Concrete Curved Buildings, Concrete Diagonal Buildings, Heavy Trapdoor, Concrete Door, Concrete Railing, Concrete Railing Gate, Heavy Glass Window."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Glass",
+  "nom": "Glass Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Glass Wall, Glass Wall Angled, Glass Wall/Roof Curved, Glass Curved Wall Angles, Glass Floor, Glass Roof, Glass Roof Corner, Glass Roof Curved Angle, Glass Halfpitches, Glass Halfpieces, Glass Half Curved Wall, Glass Beam, Glass Advanced Beams, Glass Curved Buildings, Glass Diagonal Buildings, Glass Door, Glass Window."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Ice",
+  "nom": "Ice Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Ice Wall, Ice Wall Angled, Ice Wall/Roof Curved, Ice Curved Wall Angles, Ice Floor, Ice Roof/Ramp, Ice Roof Corner, Ice Curved Roof Angles, Ice Halfpitches, Ice Halfpieces, Ice Half Curved Wall, Ice Beam, Ice Advanced Beams, Ice Curved Buildings, Ice Diagonal Buildings."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Industrial",
+  "nom": "Industrial Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Industrial Wall, Industrial Wall Angled, Industrial Roof, Industrial Beam, Industrial Roof Corner, Industrial Halfpitches, Industrial Halfpieces, Industrial Floor, Industrial Diagonal Buildings, Industrial Curved Buildings, Industrial Curved Wall Angles, Industrial Roof Curved Angle, Industrial Advanced Beams, Industrial Wall/Roof Curved, Industrial Frame, Industrial Door, Industrial Window, Industrial Trapdoor, Industrial Railing, Industrial Railing Gate, Industrial Ladder."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Limestone",
+  "nom": "Limestone Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Limestone Wall, Limestone Wall Angled, Limestone Wall/Roof Curved, Limestone Curved Wall Angles, Limestone Floor, Limestone Frame, Limestone Ramp, Limestone Roof Corner, Limestone Roof Curved Angle, Limestone Halfpitches, Limestone Halfpieces, Limestone Half Curved Wall, Limestone Beam, Limestone Advanced Beams, Limestone Curved Buildings, Limestone Diagonal Buildings."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Black_Marble",
+  "nom": "Black Marble Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Black Marble Wall, Black Marble Floor, Black Marble Ramp/Stairs, Black Marble Wall Angled, Black Marble Halfpieces, Black Marble Halfpitches, Black Marble Diagonal Buildings, Black Marble Curved Buildings, Black Marble Wall Curved, Black Marble Curved Wall Angles, Black Marble Beam, Black Marble Advanced Beams."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_White_Marble",
+  "nom": "White Marble Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "White Marble Wall, White Marble Floor, White Marble Ramp/Stairs, White Marble Wall Angled, White Marble Halfpieces, White Marble Halfpitches, White Marble Diagonal Buildings, White Marble Curved Buildings, White Marble Wall Curved, White Marble Curved Wall Angles, White Marble Beam, White Marble Advanced Beams."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Reinforced_Glass",
+  "nom": "Reinforced Glass Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Reinforced Glass Wall, Reinforced Glass Wall Angled, Reinforced Glass Wall/Roof Curved, Reinforced Glass Curved Wall Angles, Reinforced Glass Floor, Reinforced Glass Roof, Reinforced Glass Roof Corner, Reinforced Glass Roof Curved Angle, Reinforced Glass Halfpitches, Reinforced Glass Halfpieces, Reinforced Glass Half Curved Wall, Reinforced Glass Beam, Reinforced Glass Advanced Beams, Reinforced Glass Curved Buildings, Reinforced Glass Diagonal Buildings, Reinforced Glass Door, Reinforced Glass Window."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Scoria",
+  "nom": "Scoria Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Scoria Wall, Scoria Wall Angled, Scoria Wall/Roof Curved, Scoria Curved Wall Angles, Scoria Floor, Scoria Frame, Scoria Roof/Ramp, Scoria Roof Corner, Scoria Roof Curved Angle, Scoria Halfpitches, Scoria Halfpieces, Scoria Half Curved Wall, Scoria Beam, Scoria Advanced Beams, Scoria Curved Buildings, Scoria Diagonal Buildings."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Scoria_Brick",
+  "nom": "Scoria Brick Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Scoria Brick Wall, Scoria Brick Wall Angle, Scoria Brick Wall/Roof Curved, Scoria Brick Curved Wall Angles, Scoria Brick Floor, Scoria Brick Ramp, Scoria Brick Roof Corner, Scoria Brick Roof Curved Angle, Scoria Brick Halfpitches, Scoria Brick Halfpieces, Scoria Brick Half Curved Wall, Scoria Brick Beam, Scoria Brick Advanced Beams, Scoria Brick Curved Buildings, Scoria Brick Diagonal Buildings."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Stone",
+  "nom": "Stone Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Stone Wall, Stone Wall Angled, Stone Wall/Roof Curved, Stone Curved Wall Angles, Stone Floor, Stone Frame, Stone Roof/Ramp, Stone Roof Corner, Stone Roof Curved Angle, Stone Halfpitches, Stone Halfpieces, Stone Half Curved Wall, Stone Beam, Stone Advanced Beams, Stone Curved Buildings, Stone Diagonal Buildings."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Stone_Brick",
+  "nom": "Stone Brick Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Stone Brick Wall, Stone Brick Wall Angle, Stone Brick Wall/Roof Curved, Stone Brick Curved Wall Angles, Stone Brick Floor, Stone Brick Ramp, Stone Brick Roof Corner, Stone Brick Roof Curved Angle, Stone Brick Halfpitches, Stone Brick Halfpieces, Stone Brick Half Curved Wall, Stone Brick Beam, Stone Brick Advanced Beams, Stone Brick Curved Buildings, Stone Brick Diagonal Buildings, Stone Brick Fireplace, Stone Brick Fireplace Extension, Stone Brick Fireplace Cap."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Thatch",
+  "nom": "Thatch Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Thatch Wall, Thatch Wall Angled, Thatch Floor, Thatch Roof/Ramp, Thatch Roof Corner, Thatch Halfpitches, Thatch Halfpieces, Thatch Beam, Thatch Advanced Beams, Thatch Trapdoor, Thatch Door, Thatch Ladder, Thatch Railing, Thatch Railing Gate, Thatch Window."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Wood",
+  "nom": "Wood Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Wood Wall, Wood Wall Angled, Wood Floor, Wood Roof/Ramp, Wood Roof Corner, Wood Halfpitches, Wood Halfpieces, Wood Beam, Wood Advanced Beams, Wood Trapdoor, Wood Door, Wood Ladder, Wood Railing, Wood Railing Gate, Wood Window."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Interior_Wood",
+  "nom": "Interior Wood Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Interior Wood Wall, Interior Wood Wall Angled, Interior Wood Floor, Interior Curved Wood Floor, Interior Wood Ramp, Interior Wood Beam, Interior Wood Advanced Beams, Interior Wood Halfpieces, Interior Wood Halfpitches, Interior Wood Trapdoor, Interior Wood Door, Interior Wood Ladder, Interior Wood Railing, Interior Wood Gate, Interior Wood Railing Gate."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Oiled_Oak",
+  "nom": "Oiled Oak Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Oiled Oak Floor, Oiled Oak Ramp/Stairs, Oiled Oak Wall, Oiled Oak Wall Angled, Oiled Oak Halfpieces, Oiled Oak Halfpitches, Oiled Oak Diagonal Buildings, Oiled Oak Curved Buildings, Oiled Oak Wall Curved, Oiled Oak Curved Wall Angles, Oiled Oak Beam, Oiled Oak Advanced Beams."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Sandworm",
+  "nom": "Sandworm Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Sandworm Wall, Sandworm Wall Angled, Sandworm Floor, Sandworm Roof/Ramp, Sandworm Roof Corner, Sandworm Halfpitches, Sandworm Halfpieces, Sandworm Beam, Sandworm Advanced Beams."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Smoked_Oak",
+  "nom": "Smoked Oak Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Smoked Oak Floor, Smoked Oak Ramp/Stairs, Smoked Oak Wall, Smoked Oak Wall Angled, Smoked Oak Halfpieces, Smoked Oak Halfpitches, Smoked Oak Diagonal Buildings, Smoked Oak Curved Buildings, Smoked Oak Wall Curved, Smoked Oak Curved Wall Angles, Smoked Oak Beam, Smoked Oak Advanced Beams."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Teak",
+  "nom": "Teak Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Teak Floor, Teak Ramp/Stairs, Teak Wall, Teak Wall Angled, Teak Halfpieces, Teak Halfpitches, Teak Diagonal Buildings, Teak Curved Buildings, Teak Wall Curved, Teak Curved Wall Angles, Teak Beam, Teak Advanced Beams."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Walnut",
+  "nom": "Walnut Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Walnut Floor, Walnut Ramp/Stairs, Walnut Wall, Walnut Wall Angled, Walnut Halfpieces, Walnut Halfpitches, Walnut Diagonal Buildings, Walnut Curved Buildings, Walnut Wall Curved, Walnut Curved Wall Angles, Walnut Beam, Walnut Advanced Beams."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Beeswax_Wood",
+  "nom": "Beeswax Wood Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Beeswax Wood Wall, Beeswax Wood Wall Angled, Beeswax Wood Floor, Beeswax Wood Roof/Ramp, Beeswax Wood Roof Corner, Beeswax Wood Halfpitches, Beeswax Wood Halfpieces, Beeswax Wood Beam, Beeswax Wood Advanced Beams."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Wenge",
+  "nom": "Wenge Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Wenge Floor, Wenge Ramp/Stairs, Wenge Wall, Wenge Wall Angled, Wenge Halfpieces, Wenge Halfpitches, Wenge Diagonal Buildings, Wenge Curved Buildings, Wenge Wall Curved, Wenge Curved Wall Angles, Wenge Beam, Wenge Advanced Beams."
+ },
+ {
+  "rowName": "GOI_MagicBox_Kit_Whitewashed_Oak",
+  "nom": "Whitewashed Oak Building Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Whitewashed Oak Floor, Whitewashed Oak Ramp/Stairs, Whitewashed Oak Wall, Whitewashed Oak Wall Angled, Whitewashed Oak Halfpieces, Whitewashed Oak Halfpitches, Whitewashed Oak Diagonal Buildings, Whitewashed Oak Curved Buildings, Whitewashed Oak Wall Curved, Whitewashed Oak Curved Wall Angles, Whitewashed Oak Beam, Whitewashed Oak Advanced Beams."
  }
 ]

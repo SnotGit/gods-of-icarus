@@ -1,0 +1,3 @@
+magic-box\tools\tool-kit - loadout contents:
+
+- Tool Kit

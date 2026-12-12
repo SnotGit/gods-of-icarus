@@ -1,5 +1,6 @@
 magic-box\building-parts\wood-parts\wenge - loadout contents:
 
+- Wenge Building Kit
 - Floor
 - Ramp/Stairs
 - Wall

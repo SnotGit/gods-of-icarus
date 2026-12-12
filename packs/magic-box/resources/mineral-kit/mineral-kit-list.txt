@@ -1,0 +1,3 @@
+magic-box\resources\mineral-kit - loadout contents:
+
+- Mineral Kit

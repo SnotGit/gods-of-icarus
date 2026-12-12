@@ -1,5 +1,6 @@
 magic-box\building-parts\scoria-brick - loadout contents:
 
+- Scoria Brick Building Kit
 - Wall
 - Wall Angle
 - Wall/Roof Curved

@@ -1,5 +1,6 @@
 magic-box\building-parts\marble\white-marble - loadout contents:
 
+- White Marble Building Kit
 - Wall
 - Floor
 - Ramp/Stairs

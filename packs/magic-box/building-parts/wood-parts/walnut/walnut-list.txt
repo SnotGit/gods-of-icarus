@@ -1,5 +1,6 @@
 magic-box\building-parts\wood-parts\walnut - loadout contents:
 
+- Walnut Building Kit
 - Floor
 - Ramp/Stairs
 - Wall

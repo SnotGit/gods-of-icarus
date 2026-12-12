@@ -1,0 +1,5 @@
+magic-box\gadgets\gadget-boxes - loadout contents:
+
+- Advanced Orbital Exchange Interface
+- Dropship Landing Pad
+- Battery Powered Lantern

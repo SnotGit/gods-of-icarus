@@ -1,0 +1,7 @@
+magic-box\workshop\uranium\uranium-boxes - loadout contents:
+
+- Nuclear Reactor
+- Nuclear Centrifuge
+- Tesla Coil
+- Uranium Extraction Unit
+- Uranium Rod

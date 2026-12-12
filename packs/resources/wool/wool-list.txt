@@ -1,0 +1,3 @@
+resources\wool - loadout contents:
+
+- Wool x50

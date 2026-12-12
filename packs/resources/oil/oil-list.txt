@@ -1,0 +1,3 @@
+resources\oil - loadout contents:
+
+- MXC Refined Oil Canister

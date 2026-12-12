@@ -1,0 +1,6 @@
+magic-box\resources\resource-boxes - loadout contents:
+
+- Raw Uranium
+- Wool
+- Biofuel Can
+- Portable Water Tank

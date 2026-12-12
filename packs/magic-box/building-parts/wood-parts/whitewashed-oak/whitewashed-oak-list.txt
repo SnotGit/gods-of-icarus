@@ -1,5 +1,6 @@
 magic-box\building-parts\wood-parts\whitewashed-oak - loadout contents:
 
+- Whitewashed Oak Building Kit
 - Floor
 - Ramp/Stairs
 - Wall

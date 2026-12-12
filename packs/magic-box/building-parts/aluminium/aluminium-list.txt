@@ -1,5 +1,6 @@
 magic-box\building-parts\aluminium - loadout contents:
 
+- Aluminium Building Kit
 - Wall
 - Wall Angled
 - Floor

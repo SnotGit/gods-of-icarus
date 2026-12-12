@@ -1,5 +1,6 @@
 magic-box\building-parts\wood-parts\oiled-oak - loadout contents:
 
+- Oiled Oak Building Kit
 - Floor
 - Ramp/Stairs
 - Wall

@@ -10,9 +10,5 @@
   "replaces": [
     "machinary-boxes_*_P.pak"
   ],
-  "pack": [
-    "magic-box/machinary",
-    "magic-box/gadgets",
-    "magic-box/tools"
-  ]
+  "pack": ["magic-box/gadgets/gadget-boxes", "magic-box/gadgets/orbital-kit", "magic-box/npc/npc-boxes", "magic-box/npc/npc-kit", "magic-box/resources/mineral-kit", "magic-box/resources/resource-boxes", "magic-box/tools/tool-boxes", "magic-box/tools/tool-kit", "magic-box/workshop/kitchen/kitchen-furniture", "magic-box/workshop/kitchen/kitchen-kits", "magic-box/workshop/lights/light-boxes", "magic-box/workshop/lights/lights-kit", "magic-box/workshop/machinary", "magic-box/workshop/uranium/uranium-boxes", "magic-box/workshop/uranium/uranium-kit", "magic-box/workshop/workshop-kit"]
 }

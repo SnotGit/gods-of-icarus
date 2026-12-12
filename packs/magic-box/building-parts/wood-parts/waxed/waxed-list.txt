@@ -1,5 +1,6 @@
 magic-box\building-parts\wood-parts\waxed - loadout contents:
 
+- Beeswax Wood Building Kit
 - Wall
 - Wall Angled
 - Floor

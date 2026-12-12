@@ -1,5 +1,6 @@
 magic-box\building-parts\marble\black-marble - loadout contents:
 
+- Black Marble Building Kit
 - Wall
 - Floor
 - Ramp/Stairs

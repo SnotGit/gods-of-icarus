@@ -1,0 +1,6 @@
+magic-box\workshop\lights\light-boxes - loadout contents:
+
+- Frosted Light
+- Shrouded Light
+- Caged Light
+- Bunker Light

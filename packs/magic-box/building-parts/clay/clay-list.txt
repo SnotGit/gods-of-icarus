@@ -1,5 +1,6 @@
 magic-box\building-parts\clay - loadout contents:
 
+- Clay Brick Building Kit
 - Wall
 - Wall Angle
 - Wall/Roof Curved

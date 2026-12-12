@@ -1,5 +1,6 @@
 magic-box\building-parts\concrete - loadout contents:
 
+- Concrete Building Kit
 - Wall
 - Wall Angled
 - Wall/Roof Curved
