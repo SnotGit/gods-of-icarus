@@ -43119,7 +43119,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Aluminium",
-  "nom": "Aluminium Building Kit",
+  "nom": "Aluminium Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43132,7 +43132,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Clay_Brick",
-  "nom": "Clay Brick Building Kit",
+  "nom": "Clay Brick Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43145,7 +43145,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Composite",
-  "nom": "Composite Building Kit",
+  "nom": "Composite Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43158,7 +43158,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Smoked_Composite",
-  "nom": "Smoked Composite Building Kit",
+  "nom": "Smoked Composite Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43171,7 +43171,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Concrete",
-  "nom": "Concrete Building Kit",
+  "nom": "Concrete Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43184,7 +43184,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Glass",
-  "nom": "Glass Building Kit",
+  "nom": "Glass Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43197,7 +43197,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Ice",
-  "nom": "Ice Building Kit",
+  "nom": "Ice Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43210,7 +43210,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Industrial",
-  "nom": "Industrial Building Kit",
+  "nom": "Industrial Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43223,7 +43223,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Limestone",
-  "nom": "Limestone Building Kit",
+  "nom": "Limestone Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43236,7 +43236,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Black_Marble",
-  "nom": "Black Marble Building Kit",
+  "nom": "Black Marble Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43249,7 +43249,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_White_Marble",
-  "nom": "White Marble Building Kit",
+  "nom": "White Marble Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43262,7 +43262,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Reinforced_Glass",
-  "nom": "Reinforced Glass Building Kit",
+  "nom": "Reinforced Glass Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43275,7 +43275,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Scoria",
-  "nom": "Scoria Building Kit",
+  "nom": "Scoria Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43288,7 +43288,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Scoria_Brick",
-  "nom": "Scoria Brick Building Kit",
+  "nom": "Scoria Brick Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43301,7 +43301,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Stone",
-  "nom": "Stone Building Kit",
+  "nom": "Stone Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43314,7 +43314,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Stone_Brick",
-  "nom": "Stone Brick Building Kit",
+  "nom": "Stone Brick Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43327,7 +43327,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Thatch",
-  "nom": "Thatch Building Kit",
+  "nom": "Thatch Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43340,7 +43340,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Wood",
-  "nom": "Wood Building Kit",
+  "nom": "Wood Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43353,7 +43353,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Interior_Wood",
-  "nom": "Interior Wood Building Kit",
+  "nom": "Interior Wood Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43366,7 +43366,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Oiled_Oak",
-  "nom": "Oiled Oak Building Kit",
+  "nom": "Oiled Oak Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43379,7 +43379,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Sandworm",
-  "nom": "Sandworm Building Kit",
+  "nom": "Sandworm Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43392,7 +43392,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Smoked_Oak",
-  "nom": "Smoked Oak Building Kit",
+  "nom": "Smoked Oak Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43405,7 +43405,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Teak",
-  "nom": "Teak Building Kit",
+  "nom": "Teak Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43418,7 +43418,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Walnut",
-  "nom": "Walnut Building Kit",
+  "nom": "Walnut Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43431,7 +43431,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Beeswax_Wood",
-  "nom": "Beeswax Wood Building Kit",
+  "nom": "Beeswax Wood Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43444,7 +43444,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Wenge",
-  "nom": "Wenge Building Kit",
+  "nom": "Wenge Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43457,7 +43457,7 @@
  },
  {
   "rowName": "GOI_MagicBox_Kit_Whitewashed_Oak",
-  "nom": "Whitewashed Oak Building Kit",
+  "nom": "Whitewashed Oak Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
