@@ -1,6 +1,6 @@
 magic-box\workshop\kitchen\kitchen-kits - loadout contents:
 
-- Marble Kitchen Kit
-- Homestead Kitchen Kit
-- Timber Kitchen Kit
+- Marble Kit
+- Homestead Kit
+- Timber Kit
 - Curing Kit

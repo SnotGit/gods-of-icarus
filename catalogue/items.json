@@ -43041,7 +43041,7 @@
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Marble_Kitchen",
-  "nom": "Marble Kitchen Kit",
+  "nom": "Marble Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43054,7 +43054,7 @@
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Homestead_Kitchen",
-  "nom": "Homestead Kitchen Kit",
+  "nom": "Homestead Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
@@ -43067,7 +43067,7 @@
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Timber_Kitchen",
-  "nom": "Timber Kitchen Kit",
+  "nom": "Timber Kit",
   "categorie": "Packs orbitaux",
   "tags": [
    "Item.Meta.Consumable",
