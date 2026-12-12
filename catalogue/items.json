@@ -42985,7 +42985,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "1 Nuclear Reactor, 1 Uranium Rod."
+  "description": "A full kit of the Uranium list."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_NPC",
@@ -42998,7 +42998,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "1 Food Shop, 1 Cultivation Specialist Henrickson, 1 Chief Fisheries Officer Dunski, 1 Predator Control Specialist Liardet, 1 Norex Liaison \\'Agent\\', 1 Wildlife Trader Mills."
+  "description": "A full kit of the NPC list."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Tool",
@@ -43011,7 +43011,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "1 Lithium Axe, 1 Lithium Pickaxe, 1 Lithium Sickle, 1 Lithium Knife, 1 Inaris \\\"Ventura\\\" Knife, 1 Inaris \\\"Crimson\\\" Knife, 1 Larkwell Martinez Hammer, 1 Taxidermy Knife, 1 Electricity Tool, 1 Water Pipe Tool."
+  "description": "A full kit of the Tools list."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Lights",
@@ -43024,7 +43024,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "10 Frosted Light, 10 Shrouded Light, 10 Caged Light, 10 Bunker Light."
+  "description": "A full kit of the Lights list."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Mineral",
@@ -43037,7 +43037,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "1 UDA Wood Resource Supply, 1 UDA Stone Resource Supply, 1 UDA Silica Ore Resource Supply, 1 UDA Oxite Resource Supply, 1 UDA Sulfur Resource Supply, 1 UDA Iron Ore Resource Supply, 1 UDA Copper Ore Resource Supply, 1 UDA Gold Ore Resource Supply, 1 UDA Aluminium Ore Resource Supply, 1 UDA Platinum Ore Resource Supply, 1 UDA Titanium Ore Resource Supply, 1 UDA Lithium Ore Resource Supply, 1 UDA Crystallized Ruby Resource Supply, 1 UDA Obsidian Resource Supply, 1 UDA Scoria Resource Supply, 1 UDA Clay Resource Supply, 1 UDA Limestone Resource Supply, 1 UDA Dirt Resource Supply, 1 UDA Comet Coal Resource Supply, 1 UDA Synthetic Enzymes Resource Supply."
+  "description": "A full kit of the Minerals list."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Marble_Kitchen",
@@ -43050,7 +43050,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "1 Marble Plumbed Sink, 1 Electric Stove, 1 Marble Kitchen Bench, 2 Refrigerator, 8 Marble Kitchen Storage, 2 Marble Kitchen Corner Bench."
+  "description": "A full kit of the Marble kitchen."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Homestead_Kitchen",
@@ -43063,7 +43063,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "2 Homestead Refrigerator, 1 Homestead Medicine Bench, 1 Homestead Kitchen Sink, 1 Homestead Kitchen Stove, 1 Homestead Iron Stove, 1 Homestead Kitchen Bench, 2 Homestead Kitchen Corner Bench, 8 Homestead Kitchen Storage Block, 1 Homestead Butchery Bench."
+  "description": "A full kit of the Homestead kitchen."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Timber_Kitchen",
@@ -43076,7 +43076,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "1 Kitchen Bench, 1 Biofuel Stove, 1 Plumbed Sink, 8 Kitchen Storage Block, 2 Kitchen Corner Bench, 1 Butchery Bench, 1 Medicine Bench."
+  "description": "A full kit of the Timber kitchen."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Curing",
@@ -43089,7 +43089,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "1 Smoker, 1 Salting Station."
+  "description": "A full kit of the Curing list."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Orbital",
@@ -43102,7 +43102,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "1 Advanced Orbital Exchange Interface, 1 Dropship Landing Pad."
+  "description": "A full kit of the orbital deliveries."
  },
  {
   "rowName": "GOI_MachinaryBox_Kit_Workshop",
