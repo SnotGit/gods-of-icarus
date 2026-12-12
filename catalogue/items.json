@@ -43115,7 +43115,7 @@
   "poids": 100,
   "maxStack": 1,
   "deployable": false,
-  "description": "1 Advanced Masonry Bench, 1 Carpentry Bench, 1 Concrete Furnace, 1 Electric Furnace, 1 Electric Furnace, 1 Foundry, 1 Electric Carpentry Bench, 1 Electric Masonry Bench, 1 Electric Textiles Bench, 1 Chemistry Bench, 1 Glassworking Bench, 1 Fabricator, 1 Manufacturer, 1 Material Processor, 1 Polymerizer, 1 Cement Mixer, 1 Decoration Bench, 1 Electric Water Purifier, 1 Advanced Battery Rack, 1 Solar Panel, 5 Flat Solar Panel."
+  "description": "A full kit of the Machinary list."
  },
  {
   "rowName": "GOI_MagicBox_Kit_Aluminium",
