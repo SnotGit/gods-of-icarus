@@ -1,0 +1,3 @@
+magic-box\building\building-kits\wood-parts\oiled-oak - loadout contents:
+
+- Oiled Oak Kit

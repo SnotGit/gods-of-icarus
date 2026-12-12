@@ -1,0 +1,3 @@
+magic-box\building\building-kits\wood-parts\whitewashed-oak - loadout contents:
+
+- Whitewashed Oak Kit

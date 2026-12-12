@@ -1,0 +1,3 @@
+magic-box\building\building-kits\thatch - loadout contents:
+
+- Thatch Kit

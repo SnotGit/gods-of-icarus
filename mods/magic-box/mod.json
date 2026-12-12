@@ -26,6 +26,6 @@
     "magic-box/building/building-parts/thatch",
     "magic-box/building/building-parts/wood-parts/basic",
     "magic-box/building/building-parts/wood-parts/interior",
-    "magic-box/building/building-parts/wood-parts/waxed"
+    "magic-box/building/building-parts/wood-parts/waxed", "magic-box/building/building-kits/aluminium", "magic-box/building/building-kits/clay", "magic-box/building/building-kits/concrete", "magic-box/building/building-kits/glass", "magic-box/building/building-kits/ice", "magic-box/building/building-kits/limestone", "magic-box/building/building-kits/reinforced-glass", "magic-box/building/building-kits/scoria", "magic-box/building/building-kits/scoria-brick", "magic-box/building/building-kits/stone", "magic-box/building/building-kits/stone-brick", "magic-box/building/building-kits/thatch", "magic-box/building/building-kits/wood-parts/basic", "magic-box/building/building-kits/wood-parts/interior", "magic-box/building/building-kits/wood-parts/sandworm", "magic-box/building/building-kits/wood-parts/waxed"
   ]
 }

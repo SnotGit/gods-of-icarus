@@ -1,0 +1,3 @@
+magic-box\building\building-kits\composite-smoked - loadout contents:
+
+- Smoked Composite Kit

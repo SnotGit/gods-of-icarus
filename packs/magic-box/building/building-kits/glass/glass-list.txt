@@ -1,0 +1,3 @@
+magic-box\building\building-kits\glass - loadout contents:
+
+- Glass Kit

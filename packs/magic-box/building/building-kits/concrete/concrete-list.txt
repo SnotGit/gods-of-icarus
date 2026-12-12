@@ -1,0 +1,3 @@
+magic-box\building\building-kits\concrete - loadout contents:
+
+- Concrete Kit

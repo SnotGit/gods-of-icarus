@@ -1,0 +1,3 @@
+magic-box\building\building-kits\marble\white-marble - loadout contents:
+
+- White Marble Kit

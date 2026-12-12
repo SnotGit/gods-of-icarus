@@ -1,0 +1,3 @@
+magic-box\building\building-kits\limestone - loadout contents:
+
+- Limestone Kit

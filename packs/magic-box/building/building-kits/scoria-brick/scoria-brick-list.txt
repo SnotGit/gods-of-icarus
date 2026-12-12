@@ -1,0 +1,3 @@
+magic-box\building\building-kits\scoria-brick - loadout contents:
+
+- Scoria Brick Kit

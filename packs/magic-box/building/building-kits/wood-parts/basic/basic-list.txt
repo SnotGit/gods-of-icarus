@@ -1,0 +1,3 @@
+magic-box\building\building-kits\wood-parts\basic - loadout contents:
+
+- Wood Kit

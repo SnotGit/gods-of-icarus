@@ -1,0 +1,3 @@
+magic-box\building\building-kits\composite-clean - loadout contents:
+
+- Composite Kit

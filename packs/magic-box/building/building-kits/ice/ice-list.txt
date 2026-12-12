@@ -1,0 +1,3 @@
+magic-box\building\building-kits\ice - loadout contents:
+
+- Ice Kit

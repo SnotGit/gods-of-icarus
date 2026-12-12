@@ -1,0 +1,3 @@
+magic-box\building\building-kits\stone-brick - loadout contents:
+
+- Stone Brick Kit

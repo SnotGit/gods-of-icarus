@@ -1,0 +1,3 @@
+magic-box\building\building-kits\wood-parts\interior - loadout contents:
+
+- Interior Wood Kit

@@ -23,6 +23,6 @@
     "magic-box/building/building-parts/wood-parts/whitewashed-oak",
     "magic-box/building/building-parts/marble/white-marble",
     "magic-box/building/building-parts/marble/black-marble",
-    "magic-box/building/building-parts/industrial", "magic-box/building/building-kits"
+    "magic-box/building/building-parts/industrial", "magic-box/building/building-kits/composite-clean", "magic-box/building/building-kits/composite-smoked", "magic-box/building/building-kits/industrial", "magic-box/building/building-kits/marble/black-marble", "magic-box/building/building-kits/marble/white-marble", "magic-box/building/building-kits/wood-parts/oiled-oak", "magic-box/building/building-kits/wood-parts/smoked-oak", "magic-box/building/building-kits/wood-parts/teak", "magic-box/building/building-kits/wood-parts/walnut", "magic-box/building/building-kits/wood-parts/wenge", "magic-box/building/building-kits/wood-parts/whitewashed-oak"
   ]
 }

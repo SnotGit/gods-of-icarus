@@ -1,0 +1,3 @@
+magic-box\building\building-kits\wood-parts\smoked-oak - loadout contents:
+
+- Smoked Oak Kit
