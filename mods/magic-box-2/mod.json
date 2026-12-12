@@ -13,16 +13,16 @@
     "industrial_*_P.pak"
   ],
   "pack": [
-    "magic-box/building-parts/composite-clean",
-    "magic-box/building-parts/composite-smoked",
-    "magic-box/building-parts/wood-parts/wenge",
-    "magic-box/building-parts/wood-parts/walnut",
-    "magic-box/building-parts/wood-parts/oiled-oak",
-    "magic-box/building-parts/wood-parts/smoked-oak",
-    "magic-box/building-parts/wood-parts/teak",
-    "magic-box/building-parts/wood-parts/whitewashed-oak",
-    "magic-box/building-parts/marble/white-marble",
-    "magic-box/building-parts/marble/black-marble",
-    "magic-box/building-parts/industrial"
+    "magic-box/building/building-parts/composite-clean",
+    "magic-box/building/building-parts/composite-smoked",
+    "magic-box/building/building-parts/wood-parts/wenge",
+    "magic-box/building/building-parts/wood-parts/walnut",
+    "magic-box/building/building-parts/wood-parts/oiled-oak",
+    "magic-box/building/building-parts/wood-parts/smoked-oak",
+    "magic-box/building/building-parts/wood-parts/teak",
+    "magic-box/building/building-parts/wood-parts/whitewashed-oak",
+    "magic-box/building/building-parts/marble/white-marble",
+    "magic-box/building/building-parts/marble/black-marble",
+    "magic-box/building/building-parts/industrial", "magic-box/building/building-kits"
   ]
 }

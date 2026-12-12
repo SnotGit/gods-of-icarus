@@ -1,0 +1,29 @@
+magic-box\building\building-kits - loadout contents:
+
+- Aluminium Building Kit
+- Beeswax Wood Building Kit
+- Black Marble Building Kit
+- Clay Brick Building Kit
+- Composite Building Kit
+- Concrete Building Kit
+- Glass Building Kit
+- Ice Building Kit
+- Industrial Building Kit
+- Interior Wood Building Kit
+- Limestone Building Kit
+- Oiled Oak Building Kit
+- Reinforced Glass Building Kit
+- Sandworm Building Kit
+- Scoria Brick Building Kit
+- Scoria Building Kit
+- Smoked Composite Building Kit
+- Smoked Oak Building Kit
+- Stone Brick Building Kit
+- Stone Building Kit
+- Teak Building Kit
+- Thatch Building Kit
+- Walnut Building Kit
+- Wenge Building Kit
+- White Marble Building Kit
+- Whitewashed Oak Building Kit
+- Wood Building Kit
