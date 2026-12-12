@@ -4,3 +4,4 @@ magic-box\resources\resource-boxes - loadout contents:
 - Wool
 - Biofuel Can
 - Portable Water Tank
+- Uranium Rod

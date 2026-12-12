@@ -4,4 +4,3 @@ magic-box\workshop\uranium\uranium-boxes - loadout contents:
 - Nuclear Centrifuge
 - Tesla Coil
 - Uranium Extraction Unit
-- Uranium Rod
