@@ -320,14 +320,7 @@
 			"CustomProperties": {
 				"StaticWorldStats": [],
 				"StaticWorldHeldStats": [],
-				"Stats": [
-					{
-						"Stat": {
-							"Value": "IsInvulnerable_?"
-						},
-						"Value": 1
-					}
-				],
+				"Stats": [],
 				"Alterations": [],
 				"LivingItemSlots": []
 			},
