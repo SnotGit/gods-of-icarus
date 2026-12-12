@@ -43118,6 +43118,435 @@
   "description": "A full kit of the Machinary list."
  },
  {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_Burlap",
+  "nom": "Burlap Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Burlap Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_Emperor",
+  "nom": "Regent Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Regent Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_Heated",
+  "nom": "Heated Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Heated Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_Leopard",
+  "nom": "Jaguar Buffalo Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Jaguar Buffalo Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_Royal",
+  "nom": "Royal Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Royal Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_SnowLeopardSkin",
+  "nom": "Snow Leopard Skin Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Snow Leopard Skin Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_Striker",
+  "nom": "Striker Terrenus Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Striker Terrenus Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_Tusker",
+  "nom": "Black Tusker Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Black Tusker Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_WolfSkin",
+  "nom": "Wolfskin Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Wolfskin Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bed_Zebra",
+  "nom": "Zebra Animal Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Zebra Animal Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_Raptor",
+  "nom": "Specialised Raptor Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Specialised Raptor Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_Armored",
+  "nom": "Armored Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Armored Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_CrocSkin",
+  "nom": "Crocodile Skin Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Crocodile Skin Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_DeluxeLeather",
+  "nom": "Deluxe Leather Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Deluxe Leather Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_Desert",
+  "nom": "Desert Tracker Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Desert Tracker Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_Explorer",
+  "nom": "Arctic Explorer Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Arctic Explorer Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_Racing",
+  "nom": "Racing Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Racing Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_Sandworm",
+  "nom": "Sandworm Scale Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Sandworm Scale Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_BearHide",
+  "nom": "Bearhide Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Bearhide Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Saddle_QuickTamer",
+  "nom": "Quick Tamer Saddle",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Quick Tamer Saddle."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Chicken_Coop_Red",
+  "nom": "Luxury Chicken Coop",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Luxury Chicken Coop."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Food_Trough_Glass",
+  "nom": "Glass Food Trough",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Glass Food Trough."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Food_Trough_Metal",
+  "nom": "Metal Food Trough",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Metal Food Trough."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Food_Trough_Rustic",
+  "nom": "Rustic Food Trough",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Rustic Food Trough."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Water_Trough_Fountain",
+  "nom": "Ornate Water Trough",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Ornate Water Trough."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Water_Trough_Metal",
+  "nom": "Metal Water Trough",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Metal Water Trough."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Water_Trough_Stone",
+  "nom": "Stone Water Trough",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Stone Water Trough."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Animal_Bench",
+  "nom": "Ranching Station",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Ranching Station."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Food_Trough_T4",
+  "nom": "Electronic Food Trough",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Electronic Food Trough."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Water_Trough_T4",
+  "nom": "Filtered Water Trough",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Filtered Water Trough."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Bed",
+  "nom": "Bed Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A full kit of the Beds list."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Saddle",
+  "nom": "Saddle Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A full kit of the Saddles list."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Husbandry",
+  "nom": "Husbandry Kit",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "A full kit of the Husbandry list."
+ },
+ {
   "rowName": "GOI_MagicBox_Kit_Aluminium",
   "nom": "Aluminium Kit",
   "categorie": "Packs orbitaux",

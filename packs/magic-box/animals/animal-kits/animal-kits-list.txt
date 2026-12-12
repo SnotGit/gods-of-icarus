@@ -1,0 +1,5 @@
+magic-box\animals\animal-kits - loadout contents:
+
+- Bed Kit
+- Saddle Kit
+- Husbandry Kit
