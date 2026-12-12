@@ -8,3 +8,5 @@ stable\saddles - loadout contents:
 - Arctic Explorer Saddle
 - Racing Saddle
 - Sandworm Scale Saddle
+- Bearhide Saddle
+- Quick Tamer Saddle
