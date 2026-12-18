@@ -4618,7 +4618,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Alpha_Arms",
-  "nom": "Larkwell Martinez Tachyon Arm Armor",
+  "nom": "Tachyon Arm Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Gloves",
@@ -4631,7 +4631,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Alpha_Chest",
-  "nom": "Larkwell Martinez Tachyon Chest Armor",
+  "nom": "Tachyon Chest Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Chest",
@@ -4644,7 +4644,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Alpha_Feet",
-  "nom": "Larkwell Martinez Tachyon Feet Armor",
+  "nom": "Tachyon Feet Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Boots",
@@ -4657,7 +4657,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Alpha_Head",
-  "nom": "Larkwell Martinez Tachyon Head Armor",
+  "nom": "Tachyon Head Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Helmet",
@@ -4670,7 +4670,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Alpha_Legs",
-  "nom": "Larkwell Martinez Tachyon Legs Armor",
+  "nom": "Tachyon Legs Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Pants",
@@ -4683,7 +4683,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Black_Arms",
-  "nom": "LM Beastmaster Arm Armor",
+  "nom": "Beastmaster Arm Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Gloves",
@@ -4696,7 +4696,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Black_Chest",
-  "nom": "LM Beastmaster Chest Armor",
+  "nom": "Beastmaster Chest Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Chest",
@@ -4709,7 +4709,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Black_Feet",
-  "nom": "LM Beastmaster Feet Armor",
+  "nom": "Beastmaster Feet Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Boots",
@@ -4722,7 +4722,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Black_Head",
-  "nom": "LM Beastmaster Head Armor",
+  "nom": "Beastmaster Head Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Helmet",
@@ -4735,7 +4735,7 @@
  },
  {
   "rowName": "Larkwell_Armor_Black_Legs",
-  "nom": "LM Beastmaster Leg Armor",
+  "nom": "Beastmaster Leg Armor",
   "categorie": "Armures",
   "tags": [
    "Item.Armor.Pants",
@@ -4745,6 +4745,71 @@
   "maxStack": 1,
   "deployable": false,
   "description": "Part of an armor set designed for fighting alongside your creature companions."
+ },
+ {
+  "rowName": "Larkwell_Armor_White_Arms",
+  "nom": "Deepground Arm Armor",
+  "categorie": "Armures",
+  "tags": [
+   "Item.Armor.Gloves",
+   "Item.Meta"
+  ],
+  "poids": 1000,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Part of an armor set designed with the comforts of cave living in mind."
+ },
+ {
+  "rowName": "Larkwell_Armor_White_Chest",
+  "nom": "Deepground Chest Armor",
+  "categorie": "Armures",
+  "tags": [
+   "Item.Armor.Chest",
+   "Item.Meta"
+  ],
+  "poids": 1000,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Part of an armor set designed with the comforts of cave living in mind."
+ },
+ {
+  "rowName": "Larkwell_Armor_White_Feet",
+  "nom": "Deepground Feet Armor",
+  "categorie": "Armures",
+  "tags": [
+   "Item.Armor.Boots",
+   "Item.Meta"
+  ],
+  "poids": 1000,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Part of an armor set designed with the comforts of cave living in mind."
+ },
+ {
+  "rowName": "Larkwell_Armor_White_Head",
+  "nom": "Deepground Head Armor",
+  "categorie": "Armures",
+  "tags": [
+   "Item.Armor.Helmet",
+   "Item.Meta"
+  ],
+  "poids": 1000,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Part of an armor set designed with the comforts of cave living in mind."
+ },
+ {
+  "rowName": "Larkwell_Armor_White_Legs",
+  "nom": "Deepground Leg Armor",
+  "categorie": "Armures",
+  "tags": [
+   "Item.Armor.Pants",
+   "Item.Meta"
+  ],
+  "poids": 1000,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "Part of an armor set designed with the comforts of cave living in mind."
  },
  {
   "rowName": "Leather_Arms",

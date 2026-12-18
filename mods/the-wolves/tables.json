@@ -1147,6 +1147,7 @@
       "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
       "(Value=\"BasePoisonDamageResistance_%\")": 40,
       "(Value=\"BaseMovementSpeed_+\")": 150,
+      "(Value=\"BaseWeightCapacity_+\")": 1000,
       "(Value=\"BaseAttacksCauseWound_%\")": 50,
       "(Value=\"BaseMeleeDamage_+\")": 5,
       "(Value=\"BaseMeleeDamage_+%\")": 90
@@ -1193,6 +1194,7 @@
       "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
       "(Value=\"BasePoisonDamageResistance_%\")": 40,
       "(Value=\"BaseMovementSpeed_+\")": 150,
+      "(Value=\"BaseWeightCapacity_+\")": 1000,
       "(Value=\"BaseAttacksCauseWound_%\")": 100,
       "(Value=\"BaseMeleeDamage_+\")": 5,
       "(Value=\"BaseMeleeDamage_+%\")": 90
@@ -1239,6 +1241,7 @@
       "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
       "(Value=\"BasePoisonDamageResistance_%\")": 40,
       "(Value=\"BaseMovementSpeed_+\")": 150,
+      "(Value=\"BaseWeightCapacity_+\")": 1000,
       "(Value=\"BaseAttacksCauseWound_%\")": 50,
       "(Value=\"BaseMeleeDamage_+\")": 5,
       "(Value=\"BaseMeleeDamage_+%\")": 90
@@ -1285,6 +1288,7 @@
       "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
       "(Value=\"BasePoisonDamageResistance_%\")": 40,
       "(Value=\"BaseMovementSpeed_+\")": 150,
+      "(Value=\"BaseWeightCapacity_+\")": 1000,
       "(Value=\"BaseAttacksCauseWound_%\")": 100,
       "(Value=\"BaseMeleeDamage_+\")": 5,
       "(Value=\"BaseMeleeDamage_+%\")": 90
@@ -1331,6 +1335,7 @@
       "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
       "(Value=\"BasePoisonDamageResistance_%\")": 40,
       "(Value=\"BaseMovementSpeed_+\")": 150,
+      "(Value=\"BaseWeightCapacity_+\")": 1000,
       "(Value=\"BaseMeleeDamage_+%\")": 278,
       "(Value=\"BaseMaximumHealth_+\")": 3667
      },
@@ -1376,6 +1381,7 @@
       "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
       "(Value=\"BasePoisonDamageResistance_%\")": 40,
       "(Value=\"BaseMovementSpeed_+\")": 150,
+      "(Value=\"BaseWeightCapacity_+\")": 1000,
       "(Value=\"BaseMeleeDamage_+%\")": 642,
       "(Value=\"BaseMaximumHealth_+\")": 6280
      },

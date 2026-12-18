@@ -1,0 +1,7 @@
+armors\Deepground - loadout contents:
+
+- Deepground Head Armor
+- Deepground Chest Armor
+- Deepground Arm Armor
+- Deepground Leg Armor
+- Deepground Feet Armor

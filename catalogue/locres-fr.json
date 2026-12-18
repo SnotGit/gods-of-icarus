@@ -39899,21 +39899,6 @@
  "LM Beastmaster": [
   "LM Maître des Bêtes"
  ],
- "LM Beastmaster Arm Armor": [
-  "Brassards de Maître-des-bêtes"
- ],
- "LM Beastmaster Chest Armor": [
-  "Plastron de Maître-des-bêtes"
- ],
- "LM Beastmaster Feet Armor": [
-  "Bottes de Maître-des-bêtes"
- ],
- "LM Beastmaster Head Armor": [
-  "Casque de Maître-des-bêtes"
- ],
- "LM Beastmaster Leg Armor": [
-  "Jambières de Maître-des-bêtes"
- ],
  "LOAD PROSPECT": [
   "CHARGER PROSPECTION"
  ],
@@ -40310,21 +40295,6 @@
  "Larkwell Martinez Spear": [
   "Lance Larkwell Martinez"
  ],
- "Larkwell Martinez Tachyon Arm Armor": [
-  "Brassards Tachyon Larkwell Martinez"
- ],
- "Larkwell Martinez Tachyon Chest Armor": [
-  "Plastron Tachyon Larkwell Martinez"
- ],
- "Larkwell Martinez Tachyon Feet Armor": [
-  "Bottes Tachyon Larkwell Martinez"
- ],
- "Larkwell Martinez Tachyon Head Armor": [
-  "Casque Tachyon Larkwell Martinez"
- ],
- "Larkwell Martinez Tachyon Legs Armor": [
-  "Jambières Tachyon Larkwell Martinez"
- ],
  "Larkwell Martinez Tactical Backpack ": [
   "Sac à dos Tactique Larkwell Martinez "
  ],
@@ -40336,21 +40306,6 @@
  ],
  "Larkwell Martinez Whistling Bolt": [
   "Carreau Sifflant Larkwell Martinez"
- ],
- "Larkwell Martinez Xenome Arm Armor": [
-  "Brassards Xenome Larkwell Martinez"
- ],
- "Larkwell Martinez Xenome Chest Armor": [
-  "Plastron Xenome Larkwell Martinez"
- ],
- "Larkwell Martinez Xenome Feet Armor": [
-  "Bottes Xenome Larkwell Martinez"
- ],
- "Larkwell Martinez Xenome Head Armor": [
-  "Casque Xenome Larkwell Martinez"
- ],
- "Larkwell Martinez Xenome Leg Armor": [
-  "Jambières Xenome Larkwell Martinez"
  ],
  "Larkwell Martinez have been well known earthside since before Icarus was even discovered.": [
   "Larkwell Martinez était bien connue sur Terre avant même qu'Icarus n'ait été découverte."
@@ -40381,9 +40336,6 @@
  ],
  "Larkwell Whistling Arrow Bundle": [
   "Lot de Flèches Sifflantes Larkwell"
- ],
- "Larkwell White Armor Set": [
-  "Ensemble d'armures blanches Larkwell"
  ],
  "Larkwell cooked it up for Group 15.": [
   "Larkwell l'a concocté pour le Group 15."
@@ -46136,6 +46088,9 @@
  "Operations were halted by an incident at around 1300 today.": [
   "Les opérations ont été interrompues à la suite d'un incident survenu vers 13 heures aujourd'hui."
  ],
+ "Opposable Thumbs": [
+  "Pouces opposables"
+ ],
  "Optic Drive": [
   "Module optique"
  ],
@@ -46675,9 +46630,6 @@
  ],
  "Part of an armor set designed for fighting alongside your creature companions.": [
   "Fait partie d'un ensemble d'armures conçu pour combattre aux côtés de vos compagnons créatures."
- ],
- "Part of an armor set designed with the comforts of home-base living in mind.": [
-  "Une partie d'un ensemble d'armures conçu pour offrir le confort d'une vie à domicile."
  ],
  "Part of the Icarus Orbital Exchange System developed by Sinotai.": [
   "Fait partie du Système de Transaction Orbital d'Icarus développé par Sinotai."

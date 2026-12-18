@@ -2390,8 +2390,8 @@
   "description": "+{0}% Perceived Threat in Caves",
   "categorie": "Stealth",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 0,
-  "contenuMort": true
+  "utilisationsDansLeJeu": 1,
+  "contenuMort": false
  },
  {
   "stat": "BaseCaveBatExtraDamageResistance_+%",
@@ -2435,8 +2435,8 @@
   "description": "+{0}% Food Consumption in Caves",
   "categorie": "Consumption",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 0,
-  "contenuMort": true
+  "utilisationsDansLeJeu": 1,
+  "contenuMort": false
  },
  {
   "stat": "BaseCaveHealthRegen_+%",
@@ -2462,7 +2462,7 @@
   "description": "+{0}% Movement Speed in Caves",
   "categorie": "Movement",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 1,
+  "utilisationsDansLeJeu": 2,
   "contenuMort": false
  },
  {
@@ -2471,8 +2471,8 @@
   "description": "+{0}% Oxygen Consumption in Caves",
   "categorie": "Character",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 0,
-  "contenuMort": true
+  "utilisationsDansLeJeu": 5,
+  "contenuMort": false
  },
  {
   "stat": "BaseCaveStaminaRegen_+%",
@@ -2489,8 +2489,8 @@
   "description": "+{0}% Water Consumed in Caves",
   "categorie": "Consumption",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 0,
-  "contenuMort": true
+  "utilisationsDansLeJeu": 1,
+  "contenuMort": false
  },
  {
   "stat": "BaseCavewormExtraDamageResistance_+%",
@@ -3524,7 +3524,7 @@
   "description": "+{0}% Cooked Food Modifier Effectiveness",
   "categorie": "Consumption",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 2,
+  "utilisationsDansLeJeu": 1,
   "contenuMort": false
  },
  {
@@ -4640,7 +4640,7 @@
   "description": "+{0}% Fall Damage Resistance",
   "categorie": "Resistance",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 134,
+  "utilisationsDansLeJeu": 135,
   "contenuMort": false
  },
  {
@@ -6422,7 +6422,7 @@
   "description": "+{0}% Yield from Harvesting",
   "categorie": "Foraging",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 11,
+  "utilisationsDansLeJeu": 10,
   "contenuMort": false
  },
  {
@@ -6485,7 +6485,7 @@
   "description": "+{0}% Health Regeneration",
   "categorie": "Health",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 346,
+  "utilisationsDansLeJeu": 341,
   "contenuMort": false
  },
  {
@@ -9275,7 +9275,7 @@
   "description": "+{0}% chance to Resist Cave Sickness",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 18,
+  "utilisationsDansLeJeu": 23,
   "contenuMort": false
  },
  {
@@ -11741,7 +11741,7 @@
   "description": "{0}% Sleep Quality",
   "categorie": "Modifiers",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 17,
+  "utilisationsDansLeJeu": 16,
   "contenuMort": false
  },
  {
@@ -13437,6 +13437,15 @@
   "contenuMort": true
  },
  {
+  "stat": "BaseUndergroundModifierEffectiveness_+%",
+  "titre": "",
+  "description": "+{0}% Underground Modifier Effectiveness",
+  "categorie": "Modifiers",
+  "masqueeUI": false,
+  "utilisationsDansLeJeu": 5,
+  "contenuMort": false
+ },
+ {
   "stat": "BaseUnitsConsumed_+",
   "titre": "",
   "description": "+{0} Units on use",
@@ -13649,7 +13658,7 @@
   "description": "+{0}kg Weight Capacity",
   "categorie": "Weight",
   "masqueeUI": false,
-  "utilisationsDansLeJeu": 41,
+  "utilisationsDansLeJeu": 42,
   "contenuMort": false
  },
  {
@@ -24952,6 +24961,15 @@
   "titre": "Chance to Birth Twins",
   "description": "",
   "categorie": "Mounts",
+  "masqueeUI": false,
+  "utilisationsDansLeJeu": 0,
+  "contenuMort": true
+ },
+ {
+  "stat": "UndergroundModifierEffectiveness_+%",
+  "titre": "Underground Modifier Effectiveness",
+  "description": "",
+  "categorie": "Modifiers",
   "masqueeUI": false,
   "utilisationsDansLeJeu": 0,
   "contenuMort": true

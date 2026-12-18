@@ -4625,46 +4625,6 @@
   "en": "Large Advanced Aquarium",
   "fr": "Grand aquarium avancé"
  },
- "Larkwell_Armor_Alpha_Arms": {
-  "en": "Larkwell Martinez Tachyon Arm Armor",
-  "fr": "Brassards Tachyon Larkwell Martinez"
- },
- "Larkwell_Armor_Alpha_Chest": {
-  "en": "Larkwell Martinez Tachyon Chest Armor",
-  "fr": "Plastron Tachyon Larkwell Martinez"
- },
- "Larkwell_Armor_Alpha_Feet": {
-  "en": "Larkwell Martinez Tachyon Feet Armor",
-  "fr": "Bottes Tachyon Larkwell Martinez"
- },
- "Larkwell_Armor_Alpha_Head": {
-  "en": "Larkwell Martinez Tachyon Head Armor",
-  "fr": "Casque Tachyon Larkwell Martinez"
- },
- "Larkwell_Armor_Alpha_Legs": {
-  "en": "Larkwell Martinez Tachyon Legs Armor",
-  "fr": "Jambières Tachyon Larkwell Martinez"
- },
- "Larkwell_Armor_Black_Arms": {
-  "en": "LM Beastmaster Arm Armor",
-  "fr": "Brassards de Maître-des-bêtes"
- },
- "Larkwell_Armor_Black_Chest": {
-  "en": "LM Beastmaster Chest Armor",
-  "fr": "Plastron de Maître-des-bêtes"
- },
- "Larkwell_Armor_Black_Feet": {
-  "en": "LM Beastmaster Feet Armor",
-  "fr": "Bottes de Maître-des-bêtes"
- },
- "Larkwell_Armor_Black_Head": {
-  "en": "LM Beastmaster Head Armor",
-  "fr": "Casque de Maître-des-bêtes"
- },
- "Larkwell_Armor_Black_Legs": {
-  "en": "LM Beastmaster Leg Armor",
-  "fr": "Jambières de Maître-des-bêtes"
- },
  "Laser_Attachment_Electric": {
   "en": "Electric Conversion Attachment",
   "fr": "Module de conversion électrique"
@@ -9952,6 +9912,46 @@
  "Zebra_Trophy": {
   "en": "Zebra Trophy",
   "fr": "Trophée de Zèbre"
+ },
+ "Larkwell_Armor_Alpha_Arms": {
+  "en": "Tachyon Arm Armor",
+  "fr": "Brassards Tachyon Larkwell Martinez"
+ },
+ "Larkwell_Armor_Alpha_Chest": {
+  "en": "Tachyon Chest Armor",
+  "fr": "Plastron Tachyon Larkwell Martinez"
+ },
+ "Larkwell_Armor_Alpha_Feet": {
+  "en": "Tachyon Feet Armor",
+  "fr": "Bottes Tachyon Larkwell Martinez"
+ },
+ "Larkwell_Armor_Alpha_Head": {
+  "en": "Tachyon Head Armor",
+  "fr": "Casque Tachyon Larkwell Martinez"
+ },
+ "Larkwell_Armor_Alpha_Legs": {
+  "en": "Tachyon Legs Armor",
+  "fr": "Jambières Tachyon Larkwell Martinez"
+ },
+ "Larkwell_Armor_Black_Arms": {
+  "en": "Beastmaster Arm Armor",
+  "fr": "Brassards de Maître-des-bêtes"
+ },
+ "Larkwell_Armor_Black_Chest": {
+  "en": "Beastmaster Chest Armor",
+  "fr": "Plastron de Maître-des-bêtes"
+ },
+ "Larkwell_Armor_Black_Feet": {
+  "en": "Beastmaster Feet Armor",
+  "fr": "Bottes de Maître-des-bêtes"
+ },
+ "Larkwell_Armor_Black_Head": {
+  "en": "Beastmaster Head Armor",
+  "fr": "Casque de Maître-des-bêtes"
+ },
+ "Larkwell_Armor_Black_Legs": {
+  "en": "Beastmaster Leg Armor",
+  "fr": "Jambières de Maître-des-bêtes"
  },
  "Enemy_Turret_Flamethrower": {
   "en": "Blackmarket Automative Defence Turret (Flamethrower)",
