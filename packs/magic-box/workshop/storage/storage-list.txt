@@ -1,0 +1,10 @@
+magic-box\workshop\storage - loadout contents:
+
+- Plastic Crate
+- Iron Cupboard
+- MXC Crate
+- MXC "Preservation" Crate
+- Small Iron Cupboard
+- Wood Cupboard
+- Small Wood Cupboard
+- Small Interior Wood Cupboard

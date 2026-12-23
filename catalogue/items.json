@@ -43961,5 +43961,122 @@
   "maxStack": 1,
   "deployable": false,
   "description": "A kit of full whitewashed oak pieces."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Prop_Plastic_Crate",
+  "nom": "Plastic Crate",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Plastic Crate."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Metal_Cupboard",
+  "nom": "Iron Cupboard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Iron Cupboard."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Meta_Crate_Printed",
+  "nom": "MXC Crate",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 MXC Crate."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Mission_Prototype_Printed_Crate",
+  "nom": "MXC \"Preservation\" Crate",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 MXC \"Preservation\" Crate."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Metal_Cupboard_Small",
+  "nom": "Small Iron Cupboard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Small Iron Cupboard."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Kit_Wood_Cupboard",
+  "nom": "Wood Cupboard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Wood Cupboard."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Wood_Cupboard_Small",
+  "nom": "Small Wood Cupboard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Small Wood Cupboard."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Interior_Wood_Cupboard_Small",
+  "nom": "Small Interior Wood Cupboard",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "10 Small Interior Wood Cupboard."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Water_Barrel",
+  "nom": "Water Barrel",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Water Barrel."
  }
 ]
