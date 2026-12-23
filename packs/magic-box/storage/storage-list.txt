@@ -1,4 +1,4 @@
-magic-box\workshop\storage - loadout contents:
+magic-box\storage - loadout contents:
 
 - Plastic Crate
 - Iron Cupboard
