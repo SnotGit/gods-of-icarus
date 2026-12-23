@@ -44078,5 +44078,330 @@
   "maxStack": 1,
   "deployable": false,
   "description": "1 Water Barrel."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Bed",
+  "nom": "Art Deco Bed",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Bed."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Bookshelf",
+  "nom": "Art Deco Bookshelf",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Bookshelf."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Candle",
+  "nom": "Art Deco Candlestick",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Candlestick."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Dining_Chair",
+  "nom": "Art Deco Dining Chair",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Dining Chair."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Dresser",
+  "nom": "Art Deco Dresser",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Dresser."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Fireplace",
+  "nom": "Art Deco Fireplace",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Fireplace."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Fireplace_Cap",
+  "nom": "Art Deco Fireplace Cap",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Fireplace Cap."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Fireplace_Ext",
+  "nom": "Art Deco Fireplace Extension",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Fireplace Extension."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Living_Chair",
+  "nom": "Art Deco Lounge Chair",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Lounge Chair."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Living_Chair2",
+  "nom": "Art Deco 2-Seater Couch",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco 2-Seater Couch."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Living_Chair3",
+  "nom": "Art Deco 3-Seater Couch",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco 3-Seater Couch."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Nightstand",
+  "nom": "Art Deco Nightstand",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Nightstand."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Partition",
+  "nom": "Art Deco Partition",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Partition."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Rug",
+  "nom": "Art Deco Rug",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Rug."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Safe",
+  "nom": "Art Deco Safe",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Safe."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Shelf_Wall",
+  "nom": "Art Deco Wall Shelf",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Wall Shelf."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Sitting_Bench",
+  "nom": "Art Deco Sitting Bench",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Sitting Bench."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Table_10Seater",
+  "nom": "Art Deco 10-Seater Table",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco 10-Seater Table."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Table_6Seater",
+  "nom": "Art Deco 6-Seater Table",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco 6-Seater Table."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Table_Round",
+  "nom": "Art Deco Round Table",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Round Table."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Vase",
+  "nom": "Art Deco Vase",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Vase."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Vault",
+  "nom": "Art Deco Vault",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Vault."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Wall_Sign",
+  "nom": "Art Deco Wall Sign",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Wall Sign."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Gold_Wardrobe",
+  "nom": "Art Deco Wardrobe",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Art Deco Wardrobe."
+ },
+ {
+  "rowName": "GOI_MachinaryBox_Teddy_Bear",
+  "nom": "Teddy Bear",
+  "categorie": "Packs orbitaux",
+  "tags": [
+   "Item.Meta.Consumable",
+   "Item.Meta.Package"
+  ],
+  "poids": 100,
+  "maxStack": 1,
+  "deployable": false,
+  "description": "1 Teddy Bear."
  }
 ]
