@@ -15480,6 +15480,19 @@
   "description": "Primes a Male Moa for mating. Once primed, will seek out and fertilize a nearby Female Moa."
  },
  {
+  "rowName": "Fertility_Serum_Orka",
+  "nom": "Skulk Fertility Serum",
+  "categorie": "Divers",
+  "tags": [
+   "Item.Husbandry.Serum",
+   "NPC.Orka"
+  ],
+  "poids": 50,
+  "maxStack": 10,
+  "deployable": false,
+  "description": "Primes a Male Skulk for mating. Once primed, will seek out and fertilize a nearby Female Skulk."
+ },
+ {
   "rowName": "Fertility_Serum_Pig",
   "nom": "Pig Fertility Serum",
   "categorie": "Divers",
